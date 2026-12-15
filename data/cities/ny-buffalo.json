@@ -1,0 +1,182 @@
+{
+  "city": "Buffalo",
+  "state": "NY",
+  "stateName": "New York",
+  "citySlug": "buffalo",
+  "lastUpdated": "2026-12-15",
+  "metaDescription": "Where to send or receive a fax in Buffalo today: UPS Store locations on Delaware, Elmwood and Broadway, FedEx Office on Delaware Ave, and a library fax machine, with hours and prices.",
+  "intro": "Buffalo's walk-in fax options are mostly along Delaware and Elmwood. Three UPS Store locations list fax services and their own fax numbers. FedEx Office on Delaware Ave lists self-service fax prices. The Dudley Branch Library has a public fax machine.",
+  "listings": [
+    {
+      "name": "The UPS Store — 2316 Delaware Ave",
+      "website": "https://locations.theupsstore.com/ny/buffalo/2316-delaware-ave",
+      "address": {
+        "street": "2316 Delaware Ave",
+        "locality": "Buffalo",
+        "region": "NY",
+        "postalCode": "14216"
+      },
+      "phone": "(716) 877-7711",
+      "hours": "Mon–Fri 8:30 AM–7:00 PM; Sat 10:00 AM–3:30 PM; Sun 10:00 AM–3:00 PM",
+      "facts": [
+        {
+          "label": "Fax",
+          "value": "Fax services (send and receive) listed on the store page; price set by the store, so ask at the counter"
+        },
+        {
+          "label": "Store fax number",
+          "value": "(716) 877-3329 (for receiving; confirm with the store first)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "The UPS Store location page",
+          "url": "https://locations.theupsstore.com/ny/buffalo/2316-delaware-ave"
+        }
+      ],
+      "lastChecked": "2026-12-15",
+      "notes": "Holiday hours listed on the store page: 12/24: 8:30 AM–3:00 PM; 12/25: closed; 12/31: 10:00 AM–4:00 PM; 01/01: closed."
+    },
+    {
+      "name": "The UPS Store — 266 Elmwood Ave",
+      "website": "https://locations.theupsstore.com/ny/buffalo/266-elmwood-ave",
+      "address": {
+        "street": "266 Elmwood Ave",
+        "locality": "Buffalo",
+        "region": "NY",
+        "postalCode": "14222"
+      },
+      "phone": "(716) 885-5902",
+      "hours": "Mon–Fri 8:00 AM–6:00 PM; Sat 8:00 AM–4:00 PM; Sun 10:00 AM–3:00 PM",
+      "facts": [
+        {
+          "label": "Fax",
+          "value": "Fax services (send and receive) listed on the store page; price set by the store, so ask at the counter"
+        },
+        {
+          "label": "Store fax number",
+          "value": "(716) 886-3027 (for receiving; confirm with the store first)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "The UPS Store location page",
+          "url": "https://locations.theupsstore.com/ny/buffalo/266-elmwood-ave"
+        }
+      ],
+      "lastChecked": "2026-12-15",
+      "notes": "Holiday hours listed on the store page: 12/24: 8:00 AM–3:00 PM; 12/25: closed; 12/31: closed; 01/01: closed."
+    },
+    {
+      "name": "The UPS Store — 345 Broadway",
+      "website": "https://locations.theupsstore.com/ny/buffalo/345-broadway",
+      "address": {
+        "street": "345 Broadway",
+        "locality": "Buffalo",
+        "region": "NY",
+        "postalCode": "14204"
+      },
+      "phone": "(716) 370-0660",
+      "hours": "Mon–Fri 8:30 AM–6:30 PM; Sat 9:00 AM–5:00 PM; Sun Closed",
+      "facts": [
+        {
+          "label": "Fax",
+          "value": "Fax services (send and receive) listed on the store page; price set by the store, so ask at the counter"
+        },
+        {
+          "label": "Store fax number",
+          "value": "(716) 370-0661 (for receiving; confirm with the store first)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "The UPS Store location page",
+          "url": "https://locations.theupsstore.com/ny/buffalo/345-broadway"
+        }
+      ],
+      "lastChecked": "2026-12-15",
+      "notes": "Holiday hours listed on the store page: 12/24: 8:30 AM–3:00 PM; 12/25: closed; 12/31: closed; 01/01: closed."
+    },
+    {
+      "name": "FedEx Office — 2352 Delaware Ave",
+      "website": "https://local.fedex.com/en-us/ny/buffalo/office-3694",
+      "address": {
+        "street": "2352 Delaware Ave",
+        "locality": "Buffalo",
+        "region": "NY",
+        "postalCode": "14216"
+      },
+      "hours": "Not in the page's text; the FedEx location page shows them in a browser. Check before you go.",
+      "facts": [
+        {
+          "label": "Fax",
+          "value": "Self-service faxing (send and receive)"
+        },
+        {
+          "label": "Price",
+          "value": "Send $2.19/page local, $2.49/page domestic long distance; receive $1.59/page (as listed December 15, 2026)"
+        },
+        {
+          "label": "Store fax number",
+          "value": "(716) 874-4838 (for receiving)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "FedEx Office location page",
+          "url": "https://local.fedex.com/en-us/ny/buffalo/office-3694"
+        }
+      ],
+      "lastChecked": "2026-12-15"
+    },
+    {
+      "name": "Buffalo & Erie County Public Library — Dudley Branch",
+      "website": "https://www.buffalolib.org/locations-hours/dudley-branch",
+      "address": {
+        "street": "2010 South Park Ave.",
+        "locality": "Buffalo",
+        "region": "NY",
+        "postalCode": "14220"
+      },
+      "phone": "716-823-1854",
+      "hours": "Mon, Thu, Sat 10am–6pm; Tue–Wed 12noon–8pm (per 211 WNY listing; confirm with the branch)",
+      "facts": [
+        {
+          "label": "Fax",
+          "value": "Public fax machine"
+        },
+        {
+          "label": "Price",
+          "value": "$1.75 for the first page, $1 for each additional page (as listed December 15, 2026)"
+        }
+      ],
+      "notes": "211 WNY notes that credit/debit cards are not accepted for these fees, so bring cash.",
+      "sources": [
+        {
+          "label": "Dudley Branch page (buffalolib.org)",
+          "url": "https://www.buffalolib.org/locations-hours/dudley-branch"
+        },
+        {
+          "label": "211 WNY listing",
+          "url": "https://www.211wny.org/provider/8314/"
+        }
+      ],
+      "lastChecked": "2026-12-15"
+    }
+  ],
+  "tips": [
+    "Sundays: the Elmwood Ave and Delaware Ave UPS Stores list Sunday hours (10:00 AM–3:00 PM). The Broadway store is closed Sundays.",
+    "Snow days: stores can close early in a storm. Call before you drive, or use an online fax service from your phone.",
+    "To receive a fax, give the sender the store's fax number from the card and call the store first."
+  ],
+  "faqs": [
+    {
+      "q": "Where can I fax on a Sunday in Buffalo?",
+      "a": "The UPS Store locations at 2316 Delaware Ave and 266 Elmwood Ave list Sunday hours of 10:00 AM–3:00 PM and fax services (December 15, 2026). Check holiday hours on each store's page."
+    },
+    {
+      "q": "How much does it cost to fax at FedEx Office in Buffalo?",
+      "a": "The FedEx Office at 2352 Delaware Ave listed $2.19 per page for local faxes, $2.49 per page for domestic long distance, and $1.59 per page to receive (December 15, 2026)."
+    }
+  ]
+}

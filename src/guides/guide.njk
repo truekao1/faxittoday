@@ -1,0 +1,55 @@
+---
+layout: base.njk
+permalink: /guides/how-to-send-a-fax-without-a-fax-machine/
+eleventyComputed:
+  title: "How to send a fax today without a fax machine · {{ site.name }}"
+  description: "Four ways to send a fax today with no machine: shipping stores, print shops, public libraries and online fax apps, with typical prices and how to receive a fax."
+  ogType: "article"
+  pageJsonLd:
+    "@context": "https://schema.org"
+    "@type": "Article"
+    headline: "How to send a fax today without a fax machine"
+    datePublished: "2026-12-15"
+    dateModified: "2026-12-15"
+    author:
+      "@type": "Organization"
+      name: "{{ site.name }}"
+    publisher:
+      "@type": "Organization"
+      name: "{{ site.name }}"
+  breadcrumbs:
+    - name: Home
+      url: /
+    - name: Fax guide
+      url: /guides/how-to-send-a-fax-without-a-fax-machine/
+---
+<article class="page-hero wrap prose">
+  {% include "partials/breadcrumbs.njk" %}
+  <h1>How to send a fax today without a fax machine</h1>
+  <p class="lede">Four options, from cheapest to most convenient, plus how to receive one.</p>
+
+  <h2>1. A public library fax station</h2>
+  <p>Many library systems have a public fax machine. It is often the cheapest walk-in option: Carnegie Library of Pittsburgh lists faxing at $0.25 per page, and Buffalo &amp; Erie County Public Library lists $1.75 for the first page and $1 for each additional page at branches with a fax machine (as listed December 15, 2026). The catch: library machines usually send only. Carnegie Library says its machines cannot receive faxes.</p>
+
+  <h2>2. A shipping store (The UPS Store)</h2>
+  <p>Most UPS Store locations list fax services on their store page, and each store publishes its own fax number, so you can usually both send and receive. Prices are set by each store, so ask at the counter. Stores keep shorter weekend hours and many close Sundays; check the store page before you go.</p>
+
+  <h2>3. A print shop (FedEx Office)</h2>
+  <p>FedEx Office locations with self-service faxing list prices on their location pages. On December 15, 2026, Pittsburgh and Buffalo-area locations listed $2.19 per page for local faxes, $2.49 per page for domestic long distance, and $1.59 per page to receive at the store's fax number. Prices can differ by location.</p>
+
+  <h2>4. An online fax service</h2>
+  <p>Online fax services send a PDF or a photo of a signed page from your phone or browser to any fax number. They help when you're up against a deadline and nothing nearby is open. They are subscription products, so check the plan, free-trial limits and cancellation terms before you sign up. Some also give you a fax number to receive documents by email.</p>
+
+  <h2>Before you fax</h2>
+  <ul>
+    <li>Use a cover sheet with your name, a callback number, the recipient, and the page count.</li>
+    <li>Keep the confirmation page or report. It is your proof the fax went through.</li>
+    <li>For sensitive documents (ID, account numbers, medical forms), ask the recipient whether a secure upload portal is available instead.</li>
+    <li>To receive at a store, call first. Ask for the store's fax number and how it will hold the pages for you.</li>
+  </ul>
+
+  <h2>City pages</h2>
+  <ul>{% for c in cities %}<li><a href="{{ c | cityPath }}">{{ c.city }}, {{ c.state }}</a></li>{% endfor %}</ul>
+
+  {% include "partials/affiliate.njk" %}
+</article>

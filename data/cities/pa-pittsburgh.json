@@ -1,0 +1,587 @@
+{
+  "city": "Pittsburgh",
+  "state": "PA",
+  "stateName": "Pennsylvania",
+  "citySlug": "pittsburgh",
+  "lastUpdated": "2026-12-15",
+  "metaDescription": "Where to send or receive a fax in Pittsburgh today: FedEx Office and UPS Store locations with fax numbers, hours and prices, plus Carnegie Library's $0.25-a-page fax stations.",
+  "intro": "Pittsburgh has three easy walk-in fax options. Carnegie Library branches send faxes for $0.25 a page but can't receive them. FedEx Office locations list self-service fax prices. UPS Store locations list fax service and a store fax number for receiving. Oakland has all three within a few blocks of Forbes Avenue.",
+  "listings": [
+    {
+      "name": "Carnegie Library of Pittsburgh — Main (Oakland)",
+      "website": "https://carnegielibrary.org/location/main-oakland/",
+      "address": {
+        "street": "4400 Forbes Avenue",
+        "locality": "Pittsburgh",
+        "region": "PA",
+        "postalCode": "15213"
+      },
+      "phone": "412-622-3118",
+      "hours": "Mon–Thu 9:30 am–8 pm; Fri–Sun 9:30 am–5 pm",
+      "facts": [
+        {
+          "label": "Fax",
+          "value": "Fax & scan station. Send only: the library says its fax machines cannot receive faxes"
+        },
+        {
+          "label": "Price",
+          "value": "$0.25 per page to fax; scanning to email or USB is free (as listed December 15, 2026)"
+        }
+      ],
+      "notes": "The library lists fax & scan stations at ACLL, Allegheny, Beechview, Brookline, Downtown, Hazelwood, Homewood, LAMP, Lawrenceville, Main, Mt. Washington, South Side, Squirrel Hill and Woods Run.",
+      "sources": [
+        {
+          "label": "CLP Main (Oakland) location page",
+          "url": "https://carnegielibrary.org/location/main-oakland/"
+        },
+        {
+          "label": "CLP Fax & Scan Stations",
+          "url": "https://carnegielibrary.org/service/fax-scan-stations/"
+        }
+      ],
+      "lastChecked": "2026-12-15"
+    },
+    {
+      "name": "FedEx Office — 3710 Forbes Ave",
+      "website": "https://local.fedex.com/en-us/pa/pittsburgh/office-0502",
+      "address": {
+        "street": "3710 Forbes Ave",
+        "locality": "Pittsburgh",
+        "region": "PA",
+        "postalCode": "15213"
+      },
+      "hours": "Not in the page's text; the FedEx location page shows them in a browser. Check before you go.",
+      "facts": [
+        {
+          "label": "Fax",
+          "value": "Self-service faxing (send and receive)"
+        },
+        {
+          "label": "Price",
+          "value": "Send $2.19/page local, $2.49/page domestic long distance; receive $1.59/page (as listed December 15, 2026)"
+        },
+        {
+          "label": "Store fax number",
+          "value": "(412) 687-3455 (for receiving)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "FedEx Office location page",
+          "url": "https://local.fedex.com/en-us/pa/pittsburgh/office-0502"
+        }
+      ],
+      "lastChecked": "2026-12-15"
+    },
+    {
+      "name": "FedEx Office — 326 Fifth Ave",
+      "website": "https://local.fedex.com/en-us/pa/pittsburgh/office-0516",
+      "address": {
+        "street": "326 Fifth Ave",
+        "locality": "Pittsburgh",
+        "region": "PA",
+        "postalCode": "15222"
+      },
+      "hours": "Not in the page's text; the FedEx location page shows them in a browser. Check before you go.",
+      "facts": [
+        {
+          "label": "Fax",
+          "value": "Self-service faxing (send and receive)"
+        },
+        {
+          "label": "Price",
+          "value": "Send $2.19/page local, $2.49/page domestic long distance; receive $1.59/page (as listed December 15, 2026)"
+        },
+        {
+          "label": "Store fax number",
+          "value": "(412) 471-3557 (for receiving)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "FedEx Office location page",
+          "url": "https://local.fedex.com/en-us/pa/pittsburgh/office-0516"
+        }
+      ],
+      "lastChecked": "2026-12-15"
+    },
+    {
+      "name": "FedEx Office — 4771 McKnight Rd",
+      "website": "https://local.fedex.com/en-us/pa/pittsburgh/office-0518",
+      "address": {
+        "street": "4771 McKnight Rd",
+        "locality": "Pittsburgh",
+        "region": "PA",
+        "postalCode": "15237"
+      },
+      "hours": "Not in the page's text; the FedEx location page shows them in a browser. Check before you go.",
+      "facts": [
+        {
+          "label": "Fax",
+          "value": "Self-service faxing (send and receive)"
+        },
+        {
+          "label": "Price",
+          "value": "Send $2.19/page local, $2.49/page domestic long distance; receive $1.59/page (as listed December 15, 2026)"
+        },
+        {
+          "label": "Store fax number",
+          "value": "(412) 367-1720 (for receiving)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "FedEx Office location page",
+          "url": "https://local.fedex.com/en-us/pa/pittsburgh/office-0518"
+        }
+      ],
+      "lastChecked": "2026-12-15"
+    },
+    {
+      "name": "FedEx Office — 962 Greentree Rd",
+      "website": "https://local.fedex.com/en-us/pa/pittsburgh/office-0525",
+      "address": {
+        "street": "962 Greentree Rd",
+        "locality": "Pittsburgh",
+        "region": "PA",
+        "postalCode": "15220"
+      },
+      "hours": "Not in the page's text; the FedEx location page shows them in a browser. Check before you go.",
+      "facts": [
+        {
+          "label": "Fax",
+          "value": "Self-service faxing (send and receive)"
+        },
+        {
+          "label": "Price",
+          "value": "Send $2.19/page local, $2.49/page domestic long distance; receive $1.59/page (as listed December 15, 2026)"
+        },
+        {
+          "label": "Store fax number",
+          "value": "(412) 922-6961 (for receiving)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "FedEx Office location page",
+          "url": "https://local.fedex.com/en-us/pa/pittsburgh/office-0525"
+        }
+      ],
+      "lastChecked": "2026-12-15"
+    },
+    {
+      "name": "FedEx Office — 5996 Centre Ave Suite 102",
+      "website": "https://local.fedex.com/en-us/pa/pittsburgh/office-1799",
+      "address": {
+        "street": "5996 Centre Ave Suite 102",
+        "locality": "Pittsburgh",
+        "region": "PA",
+        "postalCode": "15206"
+      },
+      "hours": "Not in the page's text; the FedEx location page shows them in a browser. Check before you go.",
+      "facts": [
+        {
+          "label": "Fax",
+          "value": "Self-service faxing (send and receive)"
+        },
+        {
+          "label": "Price",
+          "value": "Send $2.19/page local, $2.49/page domestic long distance; receive $1.59/page (as listed December 15, 2026)"
+        },
+        {
+          "label": "Store fax number",
+          "value": "(412) 441-2413 (for receiving)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "FedEx Office location page",
+          "url": "https://local.fedex.com/en-us/pa/pittsburgh/office-1799"
+        }
+      ],
+      "lastChecked": "2026-12-15"
+    },
+    {
+      "name": "FedEx Office — 6308 Forbes Ave",
+      "website": "https://local.fedex.com/en-us/pa/pittsburgh/office-1946",
+      "address": {
+        "street": "6308 Forbes Ave",
+        "locality": "Pittsburgh",
+        "region": "PA",
+        "postalCode": "15217"
+      },
+      "hours": "Not in the page's text; the FedEx location page shows them in a browser. Check before you go.",
+      "facts": [
+        {
+          "label": "Fax",
+          "value": "Self-service faxing (send and receive)"
+        },
+        {
+          "label": "Price",
+          "value": "Send $2.19/page local, $2.49/page domestic long distance; receive $1.59/page (as listed December 15, 2026)"
+        },
+        {
+          "label": "Store fax number",
+          "value": "(412) 685-6004 (for receiving)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "FedEx Office location page",
+          "url": "https://local.fedex.com/en-us/pa/pittsburgh/office-1946"
+        }
+      ],
+      "lastChecked": "2026-12-15"
+    },
+    {
+      "name": "FedEx Office — 215 Summit Park Dr",
+      "website": "https://local.fedex.com/en-us/pa/pittsburgh/office-4994",
+      "address": {
+        "street": "215 Summit Park Dr",
+        "locality": "Pittsburgh",
+        "region": "PA",
+        "postalCode": "15275"
+      },
+      "hours": "Not in the page's text; the FedEx location page shows them in a browser. Check before you go.",
+      "facts": [
+        {
+          "label": "Fax",
+          "value": "Self-service faxing (send and receive)"
+        },
+        {
+          "label": "Price",
+          "value": "Send $2.19/page local, $2.49/page domestic long distance; receive $1.59/page (as listed December 15, 2026)"
+        },
+        {
+          "label": "Store fax number",
+          "value": "(412) 788-2710 (for receiving)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "FedEx Office location page",
+          "url": "https://local.fedex.com/en-us/pa/pittsburgh/office-4994"
+        }
+      ],
+      "lastChecked": "2026-12-15"
+    },
+    {
+      "name": "FedEx Office — 1720 Washington Rd",
+      "website": "https://local.fedex.com/en-us/pa/pittsburgh/office-4995",
+      "address": {
+        "street": "1720 Washington Rd",
+        "locality": "Pittsburgh",
+        "region": "PA",
+        "postalCode": "15241"
+      },
+      "hours": "Not in the page's text; the FedEx location page shows them in a browser. Check before you go.",
+      "facts": [
+        {
+          "label": "Fax",
+          "value": "Self-service faxing (send and receive)"
+        },
+        {
+          "label": "Price",
+          "value": "Send $2.19/page local, $2.49/page domestic long distance; receive $1.59/page (as listed December 15, 2026)"
+        },
+        {
+          "label": "Store fax number",
+          "value": "(412) 835-4670 (for receiving)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "FedEx Office location page",
+          "url": "https://local.fedex.com/en-us/pa/pittsburgh/office-4995"
+        }
+      ],
+      "lastChecked": "2026-12-15"
+    },
+    {
+      "name": "The UPS Store — 10 Old Clairton Rd",
+      "website": "https://locations.theupsstore.com/pa/pittsburgh/10-old-clairton-rd",
+      "address": {
+        "street": "10 Old Clairton Rd",
+        "locality": "Pittsburgh",
+        "region": "PA",
+        "postalCode": "15236"
+      },
+      "phone": "(412) 653-8020",
+      "hours": "Mon–Fri 8:00 AM–6:30 PM; Sat 10:00 AM–3:30 PM; Sun 10:00 AM–3:00 PM",
+      "facts": [
+        {
+          "label": "Fax",
+          "value": "Fax services (send and receive) listed on the store page; price set by the store, so ask at the counter"
+        },
+        {
+          "label": "Store fax number",
+          "value": "(412) 653-8021 (for receiving; confirm with the store first)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "The UPS Store location page",
+          "url": "https://locations.theupsstore.com/pa/pittsburgh/10-old-clairton-rd"
+        }
+      ],
+      "lastChecked": "2026-12-15",
+      "notes": "Holiday hours listed on the store page: 12/24: 8:00 AM–3:00 PM; 12/25: closed; 12/31: closed; 01/01: closed."
+    },
+    {
+      "name": "The UPS Store — 1151 Freeport Rd",
+      "website": "https://locations.theupsstore.com/pa/pittsburgh/1151-freeport-rd",
+      "address": {
+        "street": "1151 Freeport Rd",
+        "locality": "Pittsburgh",
+        "region": "PA",
+        "postalCode": "15238"
+      },
+      "phone": "(412) 782-4003",
+      "hours": "Mon–Fri 8:30 AM–6:30 PM; Sat 9:00 AM–5:00 PM; Sun Closed",
+      "facts": [
+        {
+          "label": "Fax",
+          "value": "Fax services (send and receive) listed on the store page; price set by the store, so ask at the counter"
+        },
+        {
+          "label": "Store fax number",
+          "value": "(412) 782-4737 (for receiving; confirm with the store first)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "The UPS Store location page",
+          "url": "https://locations.theupsstore.com/pa/pittsburgh/1151-freeport-rd"
+        }
+      ],
+      "lastChecked": "2026-12-15",
+      "notes": "Holiday hours listed on the store page: 12/24: 8:30 AM–3:00 PM; 12/25: closed; 12/31: closed; 01/01: closed."
+    },
+    {
+      "name": "The UPS Store — 1525 Park Manor Blvd",
+      "website": "https://locations.theupsstore.com/pa/pittsburgh/1525-park-manor-blvd",
+      "address": {
+        "street": "1525 Park Manor Blvd",
+        "locality": "Pittsburgh",
+        "region": "PA",
+        "postalCode": "15205"
+      },
+      "phone": "(412) 787-5912",
+      "hours": "Mon–Fri 9:00 AM–7:00 PM; Sat 10:00 AM–5:00 PM; Sun 9:00 AM–3:00 PM",
+      "facts": [
+        {
+          "label": "Fax",
+          "value": "Fax services (send and receive) listed on the store page; price set by the store, so ask at the counter"
+        },
+        {
+          "label": "Store fax number",
+          "value": "(412) 787-5914 (for receiving; confirm with the store first)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "The UPS Store location page",
+          "url": "https://locations.theupsstore.com/pa/pittsburgh/1525-park-manor-blvd"
+        }
+      ],
+      "lastChecked": "2026-12-15",
+      "notes": "Holiday hours listed on the store page: 12/24: 9:00 AM–3:00 PM; 12/25: closed; 12/31: closed; 01/01: closed."
+    },
+    {
+      "name": "The UPS Store — 1735 E Carson St",
+      "website": "https://locations.theupsstore.com/pa/pittsburgh/1735-e-carson-st",
+      "address": {
+        "street": "1735 E Carson St",
+        "locality": "Pittsburgh",
+        "region": "PA",
+        "postalCode": "15203"
+      },
+      "phone": "(412) 381-7755",
+      "hours": "Mon–Fri 8:00 AM–6:30 PM; Sat 10:00 AM–3:30 PM; Sun 10:00 AM–3:00 PM",
+      "facts": [
+        {
+          "label": "Fax",
+          "value": "Fax services (send and receive) listed on the store page; price set by the store, so ask at the counter"
+        },
+        {
+          "label": "Store fax number",
+          "value": "(412) 301-2922 (for receiving; confirm with the store first)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "The UPS Store location page",
+          "url": "https://locations.theupsstore.com/pa/pittsburgh/1735-e-carson-st"
+        }
+      ],
+      "lastChecked": "2026-12-15",
+      "notes": "Holiday hours listed on the store page: 12/24: 8:00 AM–3:00 PM; 12/25: closed; 12/31: closed; 01/01: closed."
+    },
+    {
+      "name": "The UPS Store — 2366 Golden Mile Hwy",
+      "website": "https://locations.theupsstore.com/pa/pittsburgh/2366-golden-mile-hwy",
+      "address": {
+        "street": "2366 Golden Mile Hwy",
+        "locality": "Pittsburgh",
+        "region": "PA",
+        "postalCode": "15239"
+      },
+      "phone": "(724) 733-1111",
+      "hours": "Mon–Fri 9:00 AM–7:30 PM; Sat 10:00 AM–4:00 PM; Sun 10:00 AM–3:00 PM",
+      "facts": [
+        {
+          "label": "Fax",
+          "value": "Fax services (send and receive) listed on the store page; price set by the store, so ask at the counter"
+        },
+        {
+          "label": "Store fax number",
+          "value": "(724) 733-2971 (for receiving; confirm with the store first)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "The UPS Store location page",
+          "url": "https://locations.theupsstore.com/pa/pittsburgh/2366-golden-mile-hwy"
+        }
+      ],
+      "lastChecked": "2026-12-15",
+      "notes": "Holiday hours listed on the store page: 12/24: 9:00 AM–3:00 PM; 12/25: closed; 12/31: closed; 01/01: closed."
+    },
+    {
+      "name": "The UPS Store — 301 South Hills Village",
+      "website": "https://locations.theupsstore.com/pa/pittsburgh/301-south-hills-village",
+      "address": {
+        "street": "301 South Hills Village",
+        "locality": "Pittsburgh",
+        "region": "PA",
+        "postalCode": "15241"
+      },
+      "phone": "(412) 833-5714",
+      "hours": "Mon–Fri 9:00 AM–7:00 PM; Sat 10:00 AM–5:00 PM; Sun 10:00 AM–4:00 PM",
+      "facts": [
+        {
+          "label": "Fax",
+          "value": "Fax services (send and receive) listed on the store page; price set by the store, so ask at the counter"
+        },
+        {
+          "label": "Store fax number",
+          "value": "(412) 833-5645 (for receiving; confirm with the store first)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "The UPS Store location page",
+          "url": "https://locations.theupsstore.com/pa/pittsburgh/301-south-hills-village"
+        }
+      ],
+      "lastChecked": "2026-12-15",
+      "notes": "Holiday hours listed on the store page: 12/24: 9:00 AM–3:00 PM; 12/25: closed; 12/31: closed; 01/01: closed."
+    },
+    {
+      "name": "The UPS Store — 3945 Forbes Ave",
+      "website": "https://locations.theupsstore.com/pa/pittsburgh/3945-forbes-ave",
+      "address": {
+        "street": "3945 Forbes Ave",
+        "locality": "Pittsburgh",
+        "region": "PA",
+        "postalCode": "15213"
+      },
+      "phone": "(412) 621-6261",
+      "hours": "Mon–Fri 8:30 AM–6:30 PM; Sat 9:00 AM–5:00 PM; Sun Closed",
+      "facts": [
+        {
+          "label": "Fax",
+          "value": "Fax services (send and receive) listed on the store page; price set by the store, so ask at the counter"
+        },
+        {
+          "label": "Store fax number",
+          "value": "(412) 621-6170 (for receiving; confirm with the store first)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "The UPS Store location page",
+          "url": "https://locations.theupsstore.com/pa/pittsburgh/3945-forbes-ave"
+        }
+      ],
+      "lastChecked": "2026-12-15",
+      "notes": "Holiday hours listed on the store page: 12/24: 8:30 AM–3:00 PM; 12/25: closed; 12/31: closed; 01/01: closed."
+    },
+    {
+      "name": "The UPS Store — 4885 Mc Knight Rd",
+      "website": "https://locations.theupsstore.com/pa/pittsburgh/4885-mc-knight-rd",
+      "address": {
+        "street": "4885 Mc Knight Rd",
+        "locality": "Pittsburgh",
+        "region": "PA",
+        "postalCode": "15237"
+      },
+      "phone": "(412) 369-9200",
+      "hours": "Mon–Fri 8:00 AM–6:00 PM; Sat 9:00 AM–6:00 PM; Sun 11:00 AM–4:00 PM",
+      "facts": [
+        {
+          "label": "Fax",
+          "value": "Fax services (send and receive) listed on the store page; price set by the store, so ask at the counter"
+        },
+        {
+          "label": "Store fax number",
+          "value": "(412) 369-9204 (for receiving; confirm with the store first)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "The UPS Store location page",
+          "url": "https://locations.theupsstore.com/pa/pittsburgh/4885-mc-knight-rd"
+        }
+      ],
+      "lastChecked": "2026-12-15",
+      "notes": "Holiday hours listed on the store page: 12/24: 8:00 AM–3:00 PM; 12/25: closed; 12/31: closed; 01/01: closed."
+    },
+    {
+      "name": "The UPS Store — 8878 Covenant Ave",
+      "website": "https://locations.theupsstore.com/pa/pittsburgh/8878-covenant-ave",
+      "address": {
+        "street": "8878 Covenant Ave",
+        "locality": "Pittsburgh",
+        "region": "PA",
+        "postalCode": "15237"
+      },
+      "phone": "(412) 364-8850",
+      "hours": "Mon–Fri 8:00 AM–6:00 PM; Sat 9:00 AM–5:00 PM; Sun 10:00 AM–3:00 PM",
+      "facts": [
+        {
+          "label": "Fax",
+          "value": "Fax services (send and receive) listed on the store page; price set by the store, so ask at the counter"
+        },
+        {
+          "label": "Store fax number",
+          "value": "(412) 364-8852 (for receiving; confirm with the store first)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "The UPS Store location page",
+          "url": "https://locations.theupsstore.com/pa/pittsburgh/8878-covenant-ave"
+        }
+      ],
+      "lastChecked": "2026-12-15",
+      "notes": "Holiday hours listed on the store page: 12/24: 8:00 AM–3:00 PM; 12/25: closed; 12/31: 8:00 AM–3:00 PM; 01/01: closed."
+    }
+  ],
+  "tips": [
+    "Cheapest: Carnegie Library fax & scan stations at $0.25 per page, send only (as listed December 15, 2026). Main (Oakland) is open until 8 pm Monday to Thursday.",
+    "To receive a fax, use a FedEx Office or UPS Store fax number from the cards above, and call the store first so they know to expect it.",
+    "Sundays: several UPS Store locations close (Freeport Rd, Forbes Ave). Check the hours on each card.",
+    "Holiday week: UPS Store pages list short hours on December 24 and closures on December 25 and January 1 at many locations."
+  ],
+  "faqs": [
+    {
+      "q": "Where can I fax something for cheap in Pittsburgh?",
+      "a": "Carnegie Library of Pittsburgh lists faxing at $0.25 per page at its fax & scan stations, including Main (Oakland) at 4400 Forbes Avenue. The machines send only and cannot receive (December 15, 2026)."
+    },
+    {
+      "q": "Where can I receive a fax in Pittsburgh?",
+      "a": "FedEx Office locations list receiving at $1.59 per page, and UPS Store locations list fax services with their own fax numbers. Each card above shows the store's fax number. Call first so the store expects your fax."
+    }
+  ]
+}
