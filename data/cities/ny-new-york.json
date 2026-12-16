@@ -1,0 +1,646 @@
+{
+  "city": "New York",
+  "state": "NY",
+  "stateName": "New York",
+  "citySlug": "new-york",
+  "lastUpdated": "2026-12-15",
+  "metaDescription": "Where to send or receive a fax in Manhattan today: FedEx Office and UPS Store locations from the Financial District to Washington Heights, with fax numbers, hours and listed prices.",
+  "intro": "Manhattan has walk-in fax counters in almost every neighborhood. FedEx Office locations list self-service faxing with published per-page prices, and The UPS Store locations list fax services with a store fax number for receiving. Below are locations from the Financial District up to Washington Heights, each checked on its own store page.",
+  "listings": [
+    {
+      "name": "FedEx Office — 191 Madison Ave",
+      "website": "https://local.fedex.com/en-us/ny/new-york/office-0202",
+      "address": {
+        "street": "191 Madison Ave",
+        "locality": "New York",
+        "region": "NY",
+        "postalCode": "10016"
+      },
+      "hours": "Not in the page's text; the FedEx location page shows them in a browser. Check before you go.",
+      "facts": [
+        {
+          "label": "Fax",
+          "value": "Self-service faxing (send and receive)"
+        },
+        {
+          "label": "Price",
+          "value": "Send $2.19/page local, $2.49/page domestic long distance; receive $1.59/page (as listed December 15, 2026)"
+        },
+        {
+          "label": "Store fax number",
+          "value": "(212) 685-3831 (for receiving)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "FedEx Office location page",
+          "url": "https://local.fedex.com/en-us/ny/new-york/office-0202"
+        }
+      ],
+      "lastChecked": "2026-12-15"
+    },
+    {
+      "name": "FedEx Office — 239 Seventh Ave",
+      "website": "https://local.fedex.com/en-us/ny/new-york/office-0203",
+      "address": {
+        "street": "239 Seventh Ave",
+        "locality": "New York",
+        "region": "NY",
+        "postalCode": "10011"
+      },
+      "hours": "Not in the page's text; the FedEx location page shows them in a browser. Check before you go.",
+      "facts": [
+        {
+          "label": "Fax",
+          "value": "Self-service faxing (send and receive)"
+        },
+        {
+          "label": "Price",
+          "value": "Send $2.19/page local, $2.49/page domestic long distance; receive $1.59/page (as listed December 15, 2026)"
+        },
+        {
+          "label": "Store fax number",
+          "value": "(212) 929-1560 (for receiving)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "FedEx Office location page",
+          "url": "https://local.fedex.com/en-us/ny/new-york/office-0203"
+        }
+      ],
+      "lastChecked": "2026-12-15"
+    },
+    {
+      "name": "FedEx Office — 1370 Third Ave",
+      "website": "https://local.fedex.com/en-us/ny/new-york/office-0219",
+      "address": {
+        "street": "1370 Third Ave",
+        "locality": "New York",
+        "region": "NY",
+        "postalCode": "10075"
+      },
+      "hours": "Not in the page's text; the FedEx location page shows them in a browser. Check before you go.",
+      "facts": [
+        {
+          "label": "Fax",
+          "value": "Self-service faxing (send and receive)"
+        },
+        {
+          "label": "Price",
+          "value": "Send $2.19/page local, $2.49/page domestic long distance; receive $1.59/page (as listed December 15, 2026)"
+        },
+        {
+          "label": "Store fax number",
+          "value": "(212) 628-6703 (for receiving)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "FedEx Office location page",
+          "url": "https://local.fedex.com/en-us/ny/new-york/office-0219"
+        }
+      ],
+      "lastChecked": "2026-12-15"
+    },
+    {
+      "name": "FedEx Office — 67 E 8th St",
+      "website": "https://local.fedex.com/en-us/ny/new-york/office-0230",
+      "address": {
+        "street": "67 E 8th St",
+        "locality": "New York",
+        "region": "NY",
+        "postalCode": "10003"
+      },
+      "hours": "Not in the page's text; the FedEx location page shows them in a browser. Check before you go.",
+      "facts": [
+        {
+          "label": "Fax",
+          "value": "Self-service faxing (send and receive)"
+        },
+        {
+          "label": "Price",
+          "value": "Send $2.19/page local, $2.49/page domestic long distance; receive $1.59/page (as listed December 15, 2026)"
+        },
+        {
+          "label": "Store fax number",
+          "value": "(212) 228-9281 (for receiving)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "FedEx Office location page",
+          "url": "https://local.fedex.com/en-us/ny/new-york/office-0230"
+        }
+      ],
+      "lastChecked": "2026-12-15"
+    },
+    {
+      "name": "FedEx Office — 335 Broadway",
+      "website": "https://local.fedex.com/en-us/ny/new-york/office-0231",
+      "address": {
+        "street": "335 Broadway",
+        "locality": "New York",
+        "region": "NY",
+        "postalCode": "10013"
+      },
+      "hours": "Not in the page's text; the FedEx location page shows them in a browser. Check before you go.",
+      "facts": [
+        {
+          "label": "Fax",
+          "value": "Self-service faxing (send and receive)"
+        },
+        {
+          "label": "Price",
+          "value": "Send $2.19/page local, $2.49/page domestic long distance; receive $1.59/page (as listed December 15, 2026)"
+        },
+        {
+          "label": "Store fax number",
+          "value": "(212) 406-1216 (for receiving)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "FedEx Office location page",
+          "url": "https://local.fedex.com/en-us/ny/new-york/office-0231"
+        }
+      ],
+      "lastChecked": "2026-12-15"
+    },
+    {
+      "name": "FedEx Office — 125 W 47th St",
+      "website": "https://local.fedex.com/en-us/ny/new-york/office-0264",
+      "address": {
+        "street": "125 W 47th St",
+        "locality": "New York",
+        "region": "NY",
+        "postalCode": "10036"
+      },
+      "hours": "Not in the page's text; the FedEx location page shows them in a browser. Check before you go.",
+      "facts": [
+        {
+          "label": "Fax",
+          "value": "Self-service faxing (send and receive)"
+        },
+        {
+          "label": "Price",
+          "value": "Send $2.19/page local, $2.49/page domestic long distance; receive $1.59/page (as listed December 15, 2026)"
+        },
+        {
+          "label": "Store fax number",
+          "value": "(212) 391-0263 (for receiving)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "FedEx Office location page",
+          "url": "https://local.fedex.com/en-us/ny/new-york/office-0264"
+        }
+      ],
+      "lastChecked": "2026-12-15"
+    },
+    {
+      "name": "FedEx Office — 100 Wall St",
+      "website": "https://local.fedex.com/en-us/ny/new-york/office-0346",
+      "address": {
+        "street": "100 Wall St",
+        "locality": "New York",
+        "region": "NY",
+        "postalCode": "10005"
+      },
+      "hours": "Not in the page's text; the FedEx location page shows them in a browser. Check before you go.",
+      "facts": [
+        {
+          "label": "Fax",
+          "value": "Self-service faxing (send and receive)"
+        },
+        {
+          "label": "Price",
+          "value": "Send $2.19/page local, $2.49/page domestic long distance; receive $1.59/page (as listed December 15, 2026)"
+        },
+        {
+          "label": "Store fax number",
+          "value": "(212) 269-1225 (for receiving)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "FedEx Office location page",
+          "url": "https://local.fedex.com/en-us/ny/new-york/office-0346"
+        }
+      ],
+      "lastChecked": "2026-12-15"
+    },
+    {
+      "name": "The UPS Store — 27 Trinity Pl",
+      "website": "https://locations.theupsstore.com/ny/new-york/27-trinity-pl",
+      "address": {
+        "street": "27 Trinity Pl",
+        "locality": "New York",
+        "region": "NY",
+        "postalCode": "10006"
+      },
+      "phone": "(646) 438-9871",
+      "hours": "Mon–Fri 8:30 AM–7:00 PM; Sat 11:00 AM–5:00 PM; Sun 11:00 AM–4:00 PM",
+      "facts": [
+        {
+          "label": "Fax",
+          "value": "Fax services (send and receive) listed on the store page; price set by the store, so ask at the counter"
+        },
+        {
+          "label": "Store fax number",
+          "value": "(646) 438-9659 (for receiving; confirm with the store first)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "The UPS Store location page",
+          "url": "https://locations.theupsstore.com/ny/new-york/27-trinity-pl"
+        }
+      ],
+      "lastChecked": "2026-12-15",
+      "notes": "Holiday hours listed on the store page: 12/24: 8:30 AM–3:00 PM; 12/25: closed; 12/31: closed; 01/01: closed; 01/18: closed."
+    },
+    {
+      "name": "The UPS Store — 82 Nassau St",
+      "website": "https://locations.theupsstore.com/ny/new-york/82-nassau-st",
+      "address": {
+        "street": "82 Nassau St",
+        "locality": "New York",
+        "region": "NY",
+        "postalCode": "10038"
+      },
+      "phone": "(212) 406-9010",
+      "hours": "Mon–Fri 8:30 AM–7:30 PM; Sat 12:00 PM–3:00 PM; Sun 11:00 AM–4:00 PM",
+      "facts": [
+        {
+          "label": "Fax",
+          "value": "Fax services (send and receive) listed on the store page; price set by the store, so ask at the counter"
+        },
+        {
+          "label": "Store fax number",
+          "value": "(212) 406-9008 (for receiving; confirm with the store first)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "The UPS Store location page",
+          "url": "https://locations.theupsstore.com/ny/new-york/82-nassau-st"
+        }
+      ],
+      "lastChecked": "2026-12-15",
+      "notes": "Holiday hours listed on the store page: 12/24: 8:30 AM–3:00 PM; 12/25: closed; 12/31: closed; 01/01: closed; 01/18: closed."
+    },
+    {
+      "name": "The UPS Store — 124 Hester St",
+      "website": "https://locations.theupsstore.com/ny/new-york/124-hester-st",
+      "address": {
+        "street": "124 Hester St",
+        "locality": "New York",
+        "region": "NY",
+        "postalCode": "10002"
+      },
+      "phone": "(646) 504-0303",
+      "hours": "Mon–Fri 8:30 AM–7:00 PM; Sat 10:00 AM–5:00 PM; Sun 10:00 AM–4:00 PM",
+      "facts": [
+        {
+          "label": "Fax",
+          "value": "Fax services (send and receive) listed on the store page; price set by the store, so ask at the counter"
+        },
+        {
+          "label": "Store fax number",
+          "value": "(646) 918-6201 (for receiving; confirm with the store first)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "The UPS Store location page",
+          "url": "https://locations.theupsstore.com/ny/new-york/124-hester-st"
+        }
+      ],
+      "lastChecked": "2026-12-15",
+      "notes": "Holiday hours listed on the store page: 12/24: 8:30 AM–3:00 PM; 12/25: closed; 12/31: closed; 01/01: closed; 01/18: closed."
+    },
+    {
+      "name": "The UPS Store — 30 University Place",
+      "website": "https://locations.theupsstore.com/ny/new-york/30-university-place",
+      "address": {
+        "street": "30 University Place",
+        "locality": "New York",
+        "region": "NY",
+        "postalCode": "10003"
+      },
+      "phone": "(212) 477-3350",
+      "hours": "Mon–Fri 8:30 AM–7:00 PM; Sat 11:00 AM–5:00 PM; Sun 11:00 AM–4:00 PM",
+      "facts": [
+        {
+          "label": "Fax",
+          "value": "Fax services (send and receive) listed on the store page; price set by the store, so ask at the counter"
+        },
+        {
+          "label": "Store fax number",
+          "value": "(212) 477-9510 (for receiving; confirm with the store first)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "The UPS Store location page",
+          "url": "https://locations.theupsstore.com/ny/new-york/30-university-place"
+        }
+      ],
+      "lastChecked": "2026-12-15",
+      "notes": "Holiday hours listed on the store page: 12/24: 8:30 AM–3:00 PM; 12/25: closed; 12/31: closed; 01/01: closed; 01/18: closed."
+    },
+    {
+      "name": "The UPS Store — 131 7th Ave",
+      "website": "https://locations.theupsstore.com/ny/new-york/131-7th-ave",
+      "address": {
+        "street": "131 7th Ave",
+        "locality": "New York",
+        "region": "NY",
+        "postalCode": "10011"
+      },
+      "phone": "(212) 989-3593",
+      "hours": "Mon–Fri 8:00 AM–8:00 PM; Sat 9:00 AM–6:00 PM; Sun 11:00 AM–5:00 PM",
+      "facts": [
+        {
+          "label": "Fax",
+          "value": "Fax services (send and receive) listed on the store page; price set by the store, so ask at the counter"
+        },
+        {
+          "label": "Store fax number",
+          "value": "(212) 989-3598 (for receiving; confirm with the store first)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "The UPS Store location page",
+          "url": "https://locations.theupsstore.com/ny/new-york/131-7th-ave"
+        }
+      ],
+      "lastChecked": "2026-12-15",
+      "notes": "Holiday hours listed on the store page: 12/24: 8:00 AM–3:00 PM; 12/25: closed; 12/31: closed; 01/01: closed; 01/18: closed."
+    },
+    {
+      "name": "The UPS Store — 105 E 34th St",
+      "website": "https://locations.theupsstore.com/ny/new-york/105-e-34th-st",
+      "address": {
+        "street": "105 E 34th St",
+        "locality": "New York",
+        "region": "NY",
+        "postalCode": "10016"
+      },
+      "phone": "(212) 725-0800",
+      "hours": "Mon–Fri 8:30 AM–7:00 PM; Sat 10:00 AM–5:00 PM; Sun 11:00 AM–4:00 PM",
+      "facts": [
+        {
+          "label": "Fax",
+          "value": "Fax services (send and receive) listed on the store page; price set by the store, so ask at the counter"
+        },
+        {
+          "label": "Store fax number",
+          "value": "(212) 725-0801 (for receiving; confirm with the store first)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "The UPS Store location page",
+          "url": "https://locations.theupsstore.com/ny/new-york/105-e-34th-st"
+        }
+      ],
+      "lastChecked": "2026-12-15",
+      "notes": "Holiday hours listed on the store page: 12/24: 8:30 AM–3:00 PM; 12/25: closed; 12/31: closed; 01/01: closed; 01/18: closed."
+    },
+    {
+      "name": "The UPS Store — 462 W 42nd St",
+      "website": "https://locations.theupsstore.com/ny/new-york/462-w-42nd-st",
+      "address": {
+        "street": "462 W 42nd St",
+        "locality": "New York",
+        "region": "NY",
+        "postalCode": "10036"
+      },
+      "phone": "(212) 581-2692",
+      "hours": "Mon–Fri 8:00 AM–8:00 PM; Sat 10:00 AM–6:00 PM; Sun 11:00 AM–5:00 PM",
+      "facts": [
+        {
+          "label": "Fax",
+          "value": "Fax services (send and receive) listed on the store page; price set by the store, so ask at the counter"
+        },
+        {
+          "label": "Store fax number",
+          "value": "(212) 933-4608 (for receiving; confirm with the store first)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "The UPS Store location page",
+          "url": "https://locations.theupsstore.com/ny/new-york/462-w-42nd-st"
+        }
+      ],
+      "lastChecked": "2026-12-15",
+      "notes": "Holiday hours listed on the store page: 12/24: 8:00 AM–3:00 PM; 12/25: closed; 12/31: closed; 01/01: closed; 01/18: closed."
+    },
+    {
+      "name": "The UPS Store — 348 W 57th St",
+      "website": "https://locations.theupsstore.com/ny/new-york/348-w-57th-st",
+      "address": {
+        "street": "348 W 57th St",
+        "locality": "New York",
+        "region": "NY",
+        "postalCode": "10019"
+      },
+      "phone": "(212) 960-8728",
+      "hours": "Mon–Fri 8:00 AM–8:00 PM; Sat 10:00 AM–6:00 PM; Sun 11:00 AM–5:00 PM",
+      "facts": [
+        {
+          "label": "Fax",
+          "value": "Fax services (send and receive) listed on the store page; price set by the store, so ask at the counter"
+        },
+        {
+          "label": "Store fax number",
+          "value": "(212) 960-8758 (for receiving; confirm with the store first)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "The UPS Store location page",
+          "url": "https://locations.theupsstore.com/ny/new-york/348-w-57th-st"
+        }
+      ],
+      "lastChecked": "2026-12-15",
+      "notes": "Holiday hours listed on the store page: 12/24: 8:00 AM–3:00 PM; 12/25: closed; 12/31: closed; 01/01: closed; 01/18: closed."
+    },
+    {
+      "name": "The UPS Store — 2218 Broadway",
+      "website": "https://locations.theupsstore.com/ny/new-york/2218-broadway",
+      "address": {
+        "street": "2218 Broadway",
+        "locality": "New York",
+        "region": "NY",
+        "postalCode": "10024"
+      },
+      "phone": "(212) 712-2611",
+      "hours": "Mon–Fri 8:30 AM–7:00 PM; Sat 10:00 AM–5:00 PM; Sun Closed",
+      "facts": [
+        {
+          "label": "Fax",
+          "value": "Fax services (send and receive) listed on the store page; price set by the store, so ask at the counter"
+        },
+        {
+          "label": "Store fax number",
+          "value": "(212) 712-2664 (for receiving; confirm with the store first)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "The UPS Store location page",
+          "url": "https://locations.theupsstore.com/ny/new-york/2218-broadway"
+        }
+      ],
+      "lastChecked": "2026-12-15",
+      "notes": "Holiday hours listed on the store page: 12/24: 8:30 AM–3:00 PM; 12/25: closed; 12/31: closed; 01/01: closed; 01/18: closed."
+    },
+    {
+      "name": "The UPS Store — 1202 Lexington Ave",
+      "website": "https://locations.theupsstore.com/ny/new-york/1202-lexington-ave",
+      "address": {
+        "street": "1202 Lexington Ave",
+        "locality": "New York",
+        "region": "NY",
+        "postalCode": "10028"
+      },
+      "phone": "(212) 439-6104",
+      "hours": "Mon–Fri 7:30 AM–7:30 PM; Sat 9:00 AM–5:00 PM; Sun 11:00 AM–4:00 PM",
+      "facts": [
+        {
+          "label": "Fax",
+          "value": "Fax services (send and receive) listed on the store page; price set by the store, so ask at the counter"
+        },
+        {
+          "label": "Store fax number",
+          "value": "(212) 439-6107 (for receiving; confirm with the store first)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "The UPS Store location page",
+          "url": "https://locations.theupsstore.com/ny/new-york/1202-lexington-ave"
+        }
+      ],
+      "lastChecked": "2026-12-15",
+      "notes": "Holiday hours listed on the store page: 12/24: 7:30 AM–3:00 PM; 12/25: closed; 12/31: closed; 01/01: closed; 01/18: closed."
+    },
+    {
+      "name": "The UPS Store — 603 W 115th St",
+      "website": "https://locations.theupsstore.com/ny/new-york/603-w-115th-st",
+      "address": {
+        "street": "603 W 115th St",
+        "locality": "New York",
+        "region": "NY",
+        "postalCode": "10025"
+      },
+      "phone": "(212) 865-9601",
+      "hours": "Mon–Fri 8:00 AM–8:00 PM; Sat 10:00 AM–6:00 PM; Sun 11:00 AM–5:00 PM",
+      "facts": [
+        {
+          "label": "Fax",
+          "value": "Fax services (send and receive) listed on the store page; price set by the store, so ask at the counter"
+        },
+        {
+          "label": "Store fax number",
+          "value": "(212) 865-9611 (for receiving; confirm with the store first)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "The UPS Store location page",
+          "url": "https://locations.theupsstore.com/ny/new-york/603-w-115th-st"
+        }
+      ],
+      "lastChecked": "2026-12-15",
+      "notes": "Holiday hours listed on the store page: 12/24: 8:00 AM–3:00 PM; 12/25: closed; 12/31: closed; 01/01: closed; 01/18: closed."
+    },
+    {
+      "name": "The UPS Store — 30 E 125th St",
+      "website": "https://locations.theupsstore.com/ny/new-york/30-e-125th-st",
+      "address": {
+        "street": "30 E 125th St",
+        "locality": "New York",
+        "region": "NY",
+        "postalCode": "10035"
+      },
+      "phone": "(212) 722-8204",
+      "hours": "Mon–Fri 8:00 AM–8:00 PM; Sat 10:00 AM–6:00 PM; Sun 12:00 PM–5:00 PM",
+      "facts": [
+        {
+          "label": "Fax",
+          "value": "Fax services (send and receive) listed on the store page; price set by the store, so ask at the counter"
+        },
+        {
+          "label": "Store fax number",
+          "value": "(212) 722-8203 (for receiving; confirm with the store first)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "The UPS Store location page",
+          "url": "https://locations.theupsstore.com/ny/new-york/30-e-125th-st"
+        }
+      ],
+      "lastChecked": "2026-12-15",
+      "notes": "Holiday hours listed on the store page: 12/24: 8:00 AM–3:00 PM; 12/25: closed; 12/31: closed; 01/01: closed; 01/18: closed."
+    },
+    {
+      "name": "The UPS Store — 551 W 181st St",
+      "website": "https://locations.theupsstore.com/ny/new-york/551-w-181st-st",
+      "address": {
+        "street": "551 W 181st St",
+        "locality": "New York",
+        "region": "NY",
+        "postalCode": "10033"
+      },
+      "phone": "(212) 923-2100",
+      "hours": "Mon–Fri 8:30 AM–7:00 PM; Sat 10:00 AM–5:00 PM; Sun 11:00 AM–4:00 PM",
+      "facts": [
+        {
+          "label": "Fax",
+          "value": "Fax services (send and receive) listed on the store page; price set by the store, so ask at the counter"
+        },
+        {
+          "label": "Store fax number",
+          "value": "(212) 923-0869 (for receiving; confirm with the store first)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "The UPS Store location page",
+          "url": "https://locations.theupsstore.com/ny/new-york/551-w-181st-st"
+        }
+      ],
+      "lastChecked": "2026-12-15",
+      "notes": "Holiday hours listed on the store page: 12/24: 8:30 AM–3:00 PM; 12/25: closed; 12/31: closed; 01/01: closed; 01/18: closed."
+    }
+  ],
+  "tips": [
+    "FedEx Office lists sending at $2.19 per page local and $2.49 per page domestic long distance, and receiving at $1.59 per page (as listed December 15, 2026).",
+    "To receive a fax, give the sender the store fax number from a card above, and call the store first so they know to expect it.",
+    "Late weekday hours: several UPS Store locations list 8:00 PM closing Monday to Friday (131 7th Ave, 462 W 42nd St, 348 W 57th St, 603 W 115th St, 30 E 125th St).",
+    "Sundays: The UPS Store at 2218 Broadway lists itself closed on Sunday. Most others open late morning. Check each card.",
+    "Holiday week: UPS Store pages list short hours on December 24 and closures on December 25, December 31 and January 1."
+  ],
+  "faqs": [
+    {
+      "q": "How much does it cost to fax at FedEx Office in New York?",
+      "a": "Manhattan FedEx Office location pages list sending at $2.19 per page for a local fax and $2.49 per page for a domestic fax, and receiving at $1.59 per page (as listed December 15, 2026)."
+    },
+    {
+      "q": "Where can I receive a fax in Manhattan?",
+      "a": "FedEx Office locations list receiving faxes, and UPS Store locations list fax services with their own fax numbers. Each card above shows the store's fax number. Call first so the store expects your fax."
+    },
+    {
+      "q": "Is there a fax place open on Sunday in New York City?",
+      "a": "Most UPS Store locations listed here show Sunday hours, typically 11:00 AM to 4:00 or 5:00 PM, on their store pages. The UPS Store at 2218 Broadway lists Sunday as closed."
+    }
+  ]
+}
