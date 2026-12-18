@@ -1,0 +1,631 @@
+{
+  "city": "Chicago",
+  "state": "IL",
+  "stateName": "Illinois",
+  "citySlug": "chicago",
+  "lastUpdated": "2026-12-17",
+  "metaDescription": "Where to send or receive a fax in Chicago today: FedEx Office and UPS Store locations from the Loop and River North to Lincoln Park, Wicker Park and Hyde Park, with fax numbers, hours and listed prices.",
+  "intro": "Chicago Public Library branches do not have fax machines (scanners only), so walk-in faxing in Chicago mainly runs through retail print and shipping counters. FedEx Office locations list self-service faxing with published per-page prices, and The UPS Store locations list fax services with a store fax number for receiving. Below are 20 locations across the Loop, West Loop, River North, Streeterville, South Loop, Bronzeville, Lincoln Park, Wicker Park, Logan Square, Edgewater, Hyde Park and North Park, each checked on its own store page.",
+  "listings": [
+    {
+      "name": "FedEx Office — 1242 S Canal St",
+      "website": "https://local.fedex.com/en-us/il/chicago/office-0321",
+      "address": {
+        "street": "1242 S Canal St",
+        "locality": "Chicago",
+        "region": "IL",
+        "postalCode": "60607"
+      },
+      "hours": "Not in the page's text; the FedEx location page shows them in a browser. Check before you go.",
+      "facts": [
+        {
+          "label": "Fax",
+          "value": "Self-service faxing (send and receive)"
+        },
+        {
+          "label": "Price",
+          "value": "Send $2.19/page local, $2.49/page domestic long distance; receive $1.59/page (as listed December 17, 2026)"
+        },
+        {
+          "label": "Store fax number",
+          "value": "(312) 455-0951 (for receiving)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "FedEx Office location page",
+          "url": "https://local.fedex.com/en-us/il/chicago/office-0321"
+        }
+      ],
+      "lastChecked": "2026-12-17"
+    },
+    {
+      "name": "FedEx Office — 55 E Monroe St",
+      "website": "https://local.fedex.com/en-us/il/chicago/office-0352",
+      "address": {
+        "street": "55 E Monroe St",
+        "locality": "Chicago",
+        "region": "IL",
+        "postalCode": "60603"
+      },
+      "hours": "Not in the page's text; the FedEx location page shows them in a browser. Check before you go.",
+      "facts": [
+        {
+          "label": "Fax",
+          "value": "Self-service faxing (send and receive)"
+        },
+        {
+          "label": "Price",
+          "value": "Send $2.19/page local, $2.49/page domestic long distance; receive $1.59/page (as listed December 17, 2026)"
+        },
+        {
+          "label": "Store fax number",
+          "value": "(312) 701-0733 (for receiving)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "FedEx Office location page",
+          "url": "https://local.fedex.com/en-us/il/chicago/office-0352"
+        }
+      ],
+      "lastChecked": "2026-12-17"
+    },
+    {
+      "name": "FedEx Office — 3435 N Western Ave",
+      "website": "https://local.fedex.com/en-us/il/chicago/office-0636",
+      "address": {
+        "street": "3435 N Western Ave",
+        "locality": "Chicago",
+        "region": "IL",
+        "postalCode": "60618"
+      },
+      "hours": "Not in the page's text; the FedEx location page shows them in a browser. Check before you go.",
+      "facts": [
+        {
+          "label": "Fax",
+          "value": "Self-service faxing (send and receive)"
+        },
+        {
+          "label": "Price",
+          "value": "Send $2.19/page local, $2.49/page domestic long distance; receive $1.59/page (as listed December 17, 2026)"
+        },
+        {
+          "label": "Store fax number",
+          "value": "(773) 755-4388 (for receiving)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "FedEx Office location page",
+          "url": "https://local.fedex.com/en-us/il/chicago/office-0636"
+        }
+      ],
+      "lastChecked": "2026-12-17"
+    },
+    {
+      "name": "FedEx Office — 111 E Wacker Dr",
+      "website": "https://local.fedex.com/en-us/il/chicago/office-1085",
+      "address": {
+        "street": "111 E Wacker Dr Suite Ll09",
+        "locality": "Chicago",
+        "region": "IL",
+        "postalCode": "60601"
+      },
+      "hours": "Not in the page's text; the FedEx location page shows them in a browser. Check before you go.",
+      "facts": [
+        {
+          "label": "Fax",
+          "value": "Self-service faxing (send and receive)"
+        },
+        {
+          "label": "Price",
+          "value": "Send $2.19/page local, $2.49/page domestic long distance; receive $1.59/page (as listed December 17, 2026)"
+        },
+        {
+          "label": "Store fax number",
+          "value": "(312) 938-0678 (for receiving)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "FedEx Office location page",
+          "url": "https://local.fedex.com/en-us/il/chicago/office-1085"
+        }
+      ],
+      "lastChecked": "2026-12-17"
+    },
+    {
+      "name": "FedEx Office — 608 W Lake St",
+      "website": "https://local.fedex.com/en-us/il/chicago/office-1635",
+      "address": {
+        "street": "608 W Lake St",
+        "locality": "Chicago",
+        "region": "IL",
+        "postalCode": "60661"
+      },
+      "hours": "Not in the page's text; the FedEx location page shows them in a browser. Check before you go.",
+      "facts": [
+        {
+          "label": "Fax",
+          "value": "Self-service faxing (send and receive)"
+        },
+        {
+          "label": "Price",
+          "value": "Send $2.19/page local, $2.49/page domestic long distance; receive $1.59/page (as listed December 17, 2026)"
+        },
+        {
+          "label": "Store fax number",
+          "value": "(312) 775-0918 (for receiving)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "FedEx Office location page",
+          "url": "https://local.fedex.com/en-us/il/chicago/office-1635"
+        }
+      ],
+      "lastChecked": "2026-12-17"
+    },
+    {
+      "name": "FedEx Office — 34 W Erie St",
+      "website": "https://local.fedex.com/en-us/il/chicago/office-1683",
+      "address": {
+        "street": "34 W Erie St",
+        "locality": "Chicago",
+        "region": "IL",
+        "postalCode": "60654"
+      },
+      "hours": "Not in the page's text; the FedEx location page shows them in a browser. Check before you go.",
+      "facts": [
+        {
+          "label": "Fax",
+          "value": "Self-service faxing (send and receive)"
+        },
+        {
+          "label": "Price",
+          "value": "Send $2.19/page local, $2.49/page domestic long distance; receive $1.59/page (as listed December 17, 2026)"
+        },
+        {
+          "label": "Store fax number",
+          "value": "(312) 337-2472 (for receiving)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "FedEx Office location page",
+          "url": "https://local.fedex.com/en-us/il/chicago/office-1683"
+        }
+      ],
+      "lastChecked": "2026-12-17"
+    },
+    {
+      "name": "FedEx Office — 1 S Sangamon St",
+      "website": "https://local.fedex.com/en-us/il/chicago/office-1737",
+      "address": {
+        "street": "1 S Sangamon St",
+        "locality": "Chicago",
+        "region": "IL",
+        "postalCode": "60607"
+      },
+      "hours": "Not in the page's text; the FedEx location page shows them in a browser. Check before you go.",
+      "facts": [
+        {
+          "label": "Fax",
+          "value": "Self-service faxing (send and receive)"
+        },
+        {
+          "label": "Price",
+          "value": "Send $2.19/page local, $2.49/page domestic long distance; receive $1.59/page (as listed December 17, 2026)"
+        },
+        {
+          "label": "Store fax number",
+          "value": "(312) 492-8538 (for receiving)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "FedEx Office location page",
+          "url": "https://local.fedex.com/en-us/il/chicago/office-1737"
+        }
+      ],
+      "lastChecked": "2026-12-17"
+    },
+    {
+      "name": "FedEx Office — 17 W 35th St",
+      "website": "https://local.fedex.com/en-us/il/chicago/office-1870",
+      "address": {
+        "street": "17 W 35th St Suite A",
+        "locality": "Chicago",
+        "region": "IL",
+        "postalCode": "60616"
+      },
+      "hours": "Not in the page's text; the FedEx location page shows them in a browser. Check before you go.",
+      "facts": [
+        {
+          "label": "Fax",
+          "value": "Self-service faxing (send and receive)"
+        },
+        {
+          "label": "Price",
+          "value": "Send $2.19/page local, $2.49/page domestic long distance; receive $1.59/page (as listed December 17, 2026)"
+        },
+        {
+          "label": "Store fax number",
+          "value": "(773) 924-0594 (for receiving)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "FedEx Office location page",
+          "url": "https://local.fedex.com/en-us/il/chicago/office-1870"
+        }
+      ],
+      "lastChecked": "2026-12-17"
+    },
+    {
+      "name": "FedEx Office — 744 W Fullerton Ave",
+      "website": "https://local.fedex.com/en-us/il/chicago/office-1935",
+      "address": {
+        "street": "744 W Fullerton Ave Suite 1c",
+        "locality": "Chicago",
+        "region": "IL",
+        "postalCode": "60614"
+      },
+      "hours": "Not in the page's text; the FedEx location page shows them in a browser. Check before you go.",
+      "facts": [
+        {
+          "label": "Fax",
+          "value": "Self-service faxing (send and receive)"
+        },
+        {
+          "label": "Price",
+          "value": "Send $2.19/page local, $2.49/page domestic long distance; receive $1.59/page (as listed December 17, 2026)"
+        },
+        {
+          "label": "Store fax number",
+          "value": "(773) 472-3381 (for receiving)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "FedEx Office location page",
+          "url": "https://local.fedex.com/en-us/il/chicago/office-1935"
+        }
+      ],
+      "lastChecked": "2026-12-17"
+    },
+    {
+      "name": "FedEx Office — 5240 N Pulaski Rd",
+      "website": "https://local.fedex.com/en-us/il/chicago/office-2051",
+      "address": {
+        "street": "5240 N Pulaski Rd Suite H",
+        "locality": "Chicago",
+        "region": "IL",
+        "postalCode": "60630"
+      },
+      "hours": "Not in the page's text; the FedEx location page shows them in a browser. Check before you go.",
+      "facts": [
+        {
+          "label": "Fax",
+          "value": "Self-service faxing (send and receive)"
+        },
+        {
+          "label": "Price",
+          "value": "Send $2.19/page local, $2.49/page domestic long distance; receive $1.59/page (as listed December 17, 2026)"
+        },
+        {
+          "label": "Store fax number",
+          "value": "(773) 478-1037 (for receiving)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "FedEx Office location page",
+          "url": "https://local.fedex.com/en-us/il/chicago/office-2051"
+        }
+      ],
+      "lastChecked": "2026-12-17"
+    },
+    {
+      "name": "The UPS Store — 17 E Monroe St",
+      "website": "https://locations.theupsstore.com/il/chicago/17-e-monroe-st",
+      "address": {
+        "street": "17 E Monroe St",
+        "locality": "Chicago",
+        "region": "IL",
+        "postalCode": "60603"
+      },
+      "phone": "(312) 917-1705",
+      "hours": "Mon–Fri 8:00 AM–6:30 PM; Sat 9:00 AM–5:00 PM; Sun 10:00 AM–3:00 PM",
+      "facts": [
+        {
+          "label": "Fax",
+          "value": "Fax services (send and receive) listed on the store page; price set by the store, so ask at the counter"
+        },
+        {
+          "label": "Store fax number",
+          "value": "(312) 917-1707 (for receiving; confirm with the store first)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "The UPS Store location page",
+          "url": "https://locations.theupsstore.com/il/chicago/17-e-monroe-st"
+        }
+      ],
+      "lastChecked": "2026-12-17",
+      "notes": "Holiday hours listed on the store page: 12/24: 8:00 AM–3:00 PM; 12/25: closed; 12/31: closed; 01/01: closed; 01/18: closed."
+    },
+    {
+      "name": "The UPS Store — 207 E Ohio St",
+      "website": "https://locations.theupsstore.com/il/chicago/207-e-ohio-st",
+      "address": {
+        "street": "207 E Ohio St",
+        "locality": "Chicago",
+        "region": "IL",
+        "postalCode": "60611"
+      },
+      "phone": "(312) 644-6245",
+      "hours": "Mon–Fri 8:30 AM–6:30 PM; Sat 9:00 AM–5:00 PM; Sun 10:00 AM–3:00 PM",
+      "facts": [
+        {
+          "label": "Fax",
+          "value": "Fax services (send and receive) listed on the store page; price set by the store, so ask at the counter"
+        },
+        {
+          "label": "Store fax number",
+          "value": "(312) 644-6246 (for receiving; confirm with the store first)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "The UPS Store location page",
+          "url": "https://locations.theupsstore.com/il/chicago/207-e-ohio-st"
+        }
+      ],
+      "lastChecked": "2026-12-17",
+      "notes": "Holiday hours listed on the store page: 12/24: 8:30 AM–3:00 PM; 12/25: closed; 12/31: 8:30 AM–12:30 PM; 01/01: closed; 01/18: closed."
+    },
+    {
+      "name": "The UPS Store — 1245 S Michigan Ave",
+      "website": "https://locations.theupsstore.com/il/chicago/1245-s-michigan-ave",
+      "address": {
+        "street": "1245 S Michigan Ave",
+        "locality": "Chicago",
+        "region": "IL",
+        "postalCode": "60605"
+      },
+      "phone": "(312) 431-1850",
+      "hours": "Mon–Fri 8:30 AM–7:00 PM; Sat 9:30 AM–3:00 PM; Sun 10:00 AM–3:00 PM",
+      "facts": [
+        {
+          "label": "Fax",
+          "value": "Fax services (send and receive) listed on the store page; price set by the store, so ask at the counter"
+        },
+        {
+          "label": "Store fax number",
+          "value": "(312) 431-1820 (for receiving; confirm with the store first)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "The UPS Store location page",
+          "url": "https://locations.theupsstore.com/il/chicago/1245-s-michigan-ave"
+        }
+      ],
+      "lastChecked": "2026-12-17",
+      "notes": "Holiday hours listed on the store page: 12/24: 8:30 AM–3:00 PM; 12/25: closed; 12/31: closed; 01/01: closed; 01/18: closed."
+    },
+    {
+      "name": "The UPS Store — 1507 E 53rd St",
+      "website": "https://locations.theupsstore.com/il/chicago/1507-e-53rd-st",
+      "address": {
+        "street": "1507 E 53rd St",
+        "locality": "Chicago",
+        "region": "IL",
+        "postalCode": "60615"
+      },
+      "phone": "(773) 288-3173",
+      "hours": "Mon–Fri 8:30 AM–6:30 PM; Sat 9:00 AM–5:00 PM; Sun 10:00 AM–3:00 PM",
+      "facts": [
+        {
+          "label": "Fax",
+          "value": "Fax services (send and receive) listed on the store page; price set by the store, so ask at the counter"
+        },
+        {
+          "label": "Store fax number",
+          "value": "(773) 288-3176 (for receiving; confirm with the store first)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "The UPS Store location page",
+          "url": "https://locations.theupsstore.com/il/chicago/1507-e-53rd-st"
+        }
+      ],
+      "lastChecked": "2026-12-17",
+      "notes": "Holiday hours listed on the store page: 12/24: 8:30 AM–3:00 PM; 12/25: closed; 12/31: closed; 01/01: closed; 01/18: closed."
+    },
+    {
+      "name": "The UPS Store — 1341 W Fullerton Ave",
+      "website": "https://locations.theupsstore.com/il/chicago/1341-w-fullerton-ave",
+      "address": {
+        "street": "1341 W Fullerton Ave",
+        "locality": "Chicago",
+        "region": "IL",
+        "postalCode": "60614"
+      },
+      "phone": "(773) 477-7670",
+      "hours": "Mon–Fri 9:00 AM–7:00 PM; Sat–Sun 10:00 AM–5:00 PM",
+      "facts": [
+        {
+          "label": "Fax",
+          "value": "Fax services (send and receive) listed on the store page; price set by the store, so ask at the counter"
+        },
+        {
+          "label": "Store fax number",
+          "value": "(773) 477-7811 (for receiving; confirm with the store first)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "The UPS Store location page",
+          "url": "https://locations.theupsstore.com/il/chicago/1341-w-fullerton-ave"
+        }
+      ],
+      "lastChecked": "2026-12-17",
+      "notes": "Holiday hours listed on the store page: 12/24: 9:00 AM–3:00 PM; 12/25: closed; 12/31: 9:00 AM–5:00 PM; 01/01: closed; 01/18: 9:00 AM–7:00 PM."
+    },
+    {
+      "name": "The UPS Store — 1658 N Milwaukee Ave",
+      "website": "https://locations.theupsstore.com/il/chicago/1658-n-milwaukee-ave",
+      "address": {
+        "street": "1658 N Milwaukee Ave",
+        "locality": "Chicago",
+        "region": "IL",
+        "postalCode": "60647"
+      },
+      "phone": "(773) 645-9001",
+      "hours": "Mon–Fri 8:30 AM–6:30 PM; Sat 9:00 AM–5:00 PM; Sun 10:00 AM–3:00 PM",
+      "facts": [
+        {
+          "label": "Fax",
+          "value": "Fax services (send and receive) listed on the store page; price set by the store, so ask at the counter"
+        },
+        {
+          "label": "Store fax number",
+          "value": "(773) 645-9002 (for receiving; confirm with the store first)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "The UPS Store location page",
+          "url": "https://locations.theupsstore.com/il/chicago/1658-n-milwaukee-ave"
+        }
+      ],
+      "lastChecked": "2026-12-17",
+      "notes": "Holiday hours listed on the store page: 12/24: 8:30 AM–3:00 PM; 12/25: closed; 12/31: closed; 01/01: closed; 01/18: closed."
+    },
+    {
+      "name": "The UPS Store — 2027 W Division St",
+      "website": "https://locations.theupsstore.com/il/chicago/2027-w-division-st",
+      "address": {
+        "street": "2027 W Division St",
+        "locality": "Chicago",
+        "region": "IL",
+        "postalCode": "60622"
+      },
+      "phone": "(773) 770-3573",
+      "hours": "Mon–Fri 8:30 AM–6:30 PM; Sat 9:00 AM–5:00 PM; Sun 10:00 AM–3:00 PM",
+      "facts": [
+        {
+          "label": "Fax",
+          "value": "Fax services (send and receive) listed on the store page; price set by the store, so ask at the counter"
+        },
+        {
+          "label": "Store fax number",
+          "value": "(773) 770-3512 (for receiving; confirm with the store first)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "The UPS Store location page",
+          "url": "https://locations.theupsstore.com/il/chicago/2027-w-division-st"
+        }
+      ],
+      "lastChecked": "2026-12-17",
+      "notes": "Holiday hours listed on the store page: 12/24: 8:30 AM–3:00 PM; 12/25: closed; 12/31: closed; 01/01: closed; 01/18: closed."
+    },
+    {
+      "name": "The UPS Store — 1074 W Taylor St",
+      "website": "https://locations.theupsstore.com/il/chicago/1074-w-taylor-st",
+      "address": {
+        "street": "1074 W Taylor St",
+        "locality": "Chicago",
+        "region": "IL",
+        "postalCode": "60607"
+      },
+      "phone": "(312) 226-8700",
+      "hours": "Mon–Fri 8:00 AM–7:00 PM; Sat 10:00 AM–4:00 PM; Sun 10:00 AM–3:00 PM",
+      "facts": [
+        {
+          "label": "Fax",
+          "value": "Fax services (send and receive) listed on the store page; price set by the store, so ask at the counter"
+        },
+        {
+          "label": "Store fax number",
+          "value": "(312) 226-8717 (for receiving; confirm with the store first)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "The UPS Store location page",
+          "url": "https://locations.theupsstore.com/il/chicago/1074-w-taylor-st"
+        }
+      ],
+      "lastChecked": "2026-12-17",
+      "notes": "Holiday hours listed on the store page: 12/24: 8:00 AM–3:00 PM; 12/25: closed; 12/31: closed; 01/01: closed; 01/18: closed."
+    },
+    {
+      "name": "The UPS Store — 1055 W Bryn Mawr Ave",
+      "website": "https://locations.theupsstore.com/il/chicago/1055-w-bryn-mawr-ave",
+      "address": {
+        "street": "1055 W Bryn Mawr Ave",
+        "locality": "Chicago",
+        "region": "IL",
+        "postalCode": "60660"
+      },
+      "phone": "(773) 561-3280",
+      "hours": "Mon–Fri 9:00 AM–7:00 PM; Sat 10:00 AM–6:00 PM; Sun 10:00 AM–3:00 PM",
+      "facts": [
+        {
+          "label": "Fax",
+          "value": "Fax services (send and receive) listed on the store page; price set by the store, so ask at the counter"
+        },
+        {
+          "label": "Store fax number",
+          "value": "(773) 561-3359 (for receiving; confirm with the store first)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "The UPS Store location page",
+          "url": "https://locations.theupsstore.com/il/chicago/1055-w-bryn-mawr-ave"
+        }
+      ],
+      "lastChecked": "2026-12-17",
+      "notes": "Holiday hours listed on the store page: 12/24: 9:00 AM–3:00 PM; 12/25: closed; 12/31: closed; 01/01: closed; 01/18: closed."
+    },
+    {
+      "name": "The UPS Store — 2020 N California Ave",
+      "website": "https://locations.theupsstore.com/il/chicago/2020-n-california-ave",
+      "address": {
+        "street": "2020 N California Ave",
+        "locality": "Chicago",
+        "region": "IL",
+        "postalCode": "60647"
+      },
+      "phone": "(773) 645-9006",
+      "hours": "Mon–Fri 8:30 AM–6:30 PM; Sat 9:00 AM–5:00 PM; Sun 10:00 AM–3:00 PM",
+      "facts": [
+        {
+          "label": "Fax",
+          "value": "Fax services (send and receive) listed on the store page; price set by the store, so ask at the counter"
+        },
+        {
+          "label": "Store fax number",
+          "value": "(773) 645-9007 (for receiving; confirm with the store first)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "The UPS Store location page",
+          "url": "https://locations.theupsstore.com/il/chicago/2020-n-california-ave"
+        }
+      ],
+      "lastChecked": "2026-12-17",
+      "notes": "Holiday hours listed on the store page: 12/24: 8:30 AM–3:00 PM; 12/25: closed; 12/31: closed; 01/01: closed; 01/18: closed."
+    }
+  ]
+}
