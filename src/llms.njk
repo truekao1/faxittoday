@@ -1,0 +1,26 @@
+---
+permalink: /llms.txt
+eleventyExcludeFromCollections: true
+---
+# {{site.name | safe}}
+
+> {{site.tagline | safe}}
+
+{{site.description | safe}}
+
+City pages list walk-in places that send and receive faxes (shipping stores, print shops, libraries), with hours, fax numbers, and listed prices. Every listing names the public source it was copied from and the date it was checked. {{site.name | safe}} is an independent directory and does not take bookings.
+
+## Start here
+
+- [{{site.name | safe}} home](https://truekao1.github.io/faxittoday/): overview and the full list of cities covered
+- [How to send a fax today without a fax machine](https://truekao1.github.io/faxittoday/guides/how-to-send-a-fax-without-a-fax-machine/)
+- [About {{site.name | safe}}](https://truekao1.github.io/faxittoday/about/): how listings are chosen and checked
+
+## Cities
+
+{% for c in cities %}- [{{c.city | safe}}, {{c.state | safe}}](https://truekao1.github.io/faxittoday/{{ c.state | lower }}/{{ c.citySlug }}/){% if c.lastUpdated %} - updated {{c.lastUpdated | safe}}{% endif %}
+{% endfor %}
+
+## Related directories
+
+- [LateNotary](https://truekao1.github.io/latenotary/): notaries open after hours, on weekends, or mobile
