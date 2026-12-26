@@ -1,0 +1,367 @@
+{
+ "city": "Boston",
+ "state": "MA",
+ "stateName": "Massachusetts",
+ "citySlug": "boston",
+ "lastUpdated": "2026-12-25",
+ "metaDescription": "Where to send or receive a fax in Boston, MA today: FedEx Office and UPS Store locations in the Financial District, Government Center, Back Bay, Beacon Hill, Downtown Crossing, the South End, Fenway, Allston and the North End, with fax numbers, hours and listed prices.",
+ "intro": "Walk-in faxing in Boston mainly runs through retail print and shipping counters. FedEx Office locations list self-service faxing with published per-page prices, and The UPS Store locations list fax services with a store fax number for receiving. Below are 11 locations with Boston addresses: downtown (Post Office Square, Center Plaza, Tremont Street and Commercial Street), Beacon Hill (Charles Street), Back Bay (Dartmouth Street and Newbury Street), the South End (Columbus Avenue and Huntington Avenue), Fenway and Kenmore (Boylston Street) and Allston (Commonwealth Avenue), each checked on its own store page.",
+ "listings": [
+  {
+   "name": "FedEx Office — 10 Post Office Sq",
+   "website": "https://local.fedex.com/en-us/ma/boston/office-0248",
+   "address": {
+    "street": "10 Post Office Sq",
+    "locality": "Boston",
+    "region": "MA",
+    "postalCode": "02109"
+   },
+   "hours": "Not in the page's text; the FedEx location page shows them in a browser. Check before you go.",
+   "facts": [
+    {
+     "label": "Fax",
+     "value": "Self-service faxing (send and receive)"
+    },
+    {
+     "label": "Price",
+     "value": "Send $2.19/page local, $2.49/page domestic long distance; receive $1.59/page (as listed on 2026-12-25)"
+    },
+    {
+     "label": "Store fax number",
+     "value": "(617) 482-4404 (for receiving)"
+    }
+   ],
+   "sources": [
+    {
+     "label": "FedEx Office location page",
+     "url": "https://local.fedex.com/en-us/ma/boston/office-0248"
+    }
+   ],
+   "lastChecked": "2026-12-25"
+  },
+  {
+   "name": "FedEx Office — 2 Center Plaza",
+   "website": "https://local.fedex.com/en-us/ma/boston/office-0272",
+   "address": {
+    "street": "2 Center Plaza",
+    "locality": "Boston",
+    "region": "MA",
+    "postalCode": "02108"
+   },
+   "hours": "Not in the page's text; the FedEx location page shows them in a browser. Check before you go.",
+   "facts": [
+    {
+     "label": "Fax",
+     "value": "Self-service faxing (send and receive)"
+    },
+    {
+     "label": "Price",
+     "value": "Send $2.19/page local, $2.49/page domestic long distance; receive $1.59/page (as listed on 2026-12-25)"
+    },
+    {
+     "label": "Store fax number",
+     "value": "(617) 973-9030 (for receiving)"
+    }
+   ],
+   "sources": [
+    {
+     "label": "FedEx Office location page",
+     "url": "https://local.fedex.com/en-us/ma/boston/office-0272"
+    }
+   ],
+   "lastChecked": "2026-12-25"
+  },
+  {
+   "name": "FedEx Office — 131 Dartmouth St",
+   "website": "https://local.fedex.com/en-us/ma/boston/office-5123",
+   "address": {
+    "street": "131 Dartmouth St",
+    "locality": "Boston",
+    "region": "MA",
+    "postalCode": "02116"
+   },
+   "hours": "Not in the page's text; the FedEx location page shows them in a browser. Check before you go.",
+   "facts": [
+    {
+     "label": "Fax",
+     "value": "Self-service faxing (send and receive)"
+    },
+    {
+     "label": "Price",
+     "value": "Send $2.19/page local, $2.49/page domestic long distance; receive $1.59/page (as listed on 2026-12-25)"
+    },
+    {
+     "label": "Store fax number",
+     "value": "(617) 262-6265 (for receiving)"
+    }
+   ],
+   "sources": [
+    {
+     "label": "FedEx Office location page",
+     "url": "https://local.fedex.com/en-us/ma/boston/office-5123"
+    }
+   ],
+   "lastChecked": "2026-12-25"
+  },
+  {
+   "name": "The UPS Store — 1089 Commonwealth Ave",
+   "website": "https://locations.theupsstore.com/ma/boston/1089-commonwealth-ave",
+   "address": {
+    "street": "1089 Commonwealth Ave",
+    "locality": "Boston",
+    "region": "MA",
+    "postalCode": "02215"
+   },
+   "phone": "(617) 254-7173",
+   "hours": "Mon–Fri 9:00 AM–7:00 PM; Sat 10:00 AM–6:00 PM; Sun 11:00 AM–4:00 PM",
+   "facts": [
+    {
+     "label": "Fax",
+     "value": "Fax services (send and receive) listed on the store page; price set by the store, so ask at the counter"
+    },
+    {
+     "label": "Store fax number",
+     "value": "(617) 254-8088 (for receiving; confirm with the store first)"
+    }
+   ],
+   "sources": [
+    {
+     "label": "The UPS Store location page",
+     "url": "https://locations.theupsstore.com/ma/boston/1089-commonwealth-ave"
+    }
+   ],
+   "lastChecked": "2026-12-25",
+   "notes": "Holiday hours listed on the store page: 12/24: 9:00 AM–3:00 PM; 12/25: closed; 12/31: closed; 01/01: closed; 01/18: closed."
+  },
+  {
+   "name": "The UPS Store — 1363 Boylston St",
+   "website": "https://locations.theupsstore.com/ma/boston/1363-boylston-st",
+   "address": {
+    "street": "1363 Boylston St",
+    "locality": "Boston",
+    "region": "MA",
+    "postalCode": "02215"
+   },
+   "phone": "(617) 738-4461",
+   "hours": "Mon–Fri 8:30 AM–7:00 PM; Sat 10:00 AM–5:00 PM; Sun 10:00 AM–4:00 PM",
+   "facts": [
+    {
+     "label": "Fax",
+     "value": "Fax services (send and receive) listed on the store page; price set by the store, so ask at the counter"
+    },
+    {
+     "label": "Store fax number",
+     "value": "(617) 738-4960 (for receiving; confirm with the store first)"
+    }
+   ],
+   "sources": [
+    {
+     "label": "The UPS Store location page",
+     "url": "https://locations.theupsstore.com/ma/boston/1363-boylston-st"
+    }
+   ],
+   "lastChecked": "2026-12-25",
+   "notes": "Holiday hours listed on the store page: 12/24: 8:30 AM–3:00 PM; 12/25: closed; 12/31: 8:30 AM–3:00 PM; 01/01: closed; 01/18: closed."
+  },
+  {
+   "name": "The UPS Store — 139 Charles St",
+   "website": "https://locations.theupsstore.com/ma/boston/139-charles-st",
+   "address": {
+    "street": "139 Charles St",
+    "locality": "Boston",
+    "region": "MA",
+    "postalCode": "02114"
+   },
+   "phone": "(617) 573-0005",
+   "hours": "Mon–Fri 9:00 AM–7:00 PM; Sat 10:00 AM–6:00 PM; Sun 11:00 AM–4:00 PM",
+   "facts": [
+    {
+     "label": "Fax",
+     "value": "Fax services (send and receive) listed on the store page; price set by the store, so ask at the counter"
+    },
+    {
+     "label": "Store fax number",
+     "value": "(617) 573-0052 (for receiving; confirm with the store first)"
+    }
+   ],
+   "sources": [
+    {
+     "label": "The UPS Store location page",
+     "url": "https://locations.theupsstore.com/ma/boston/139-charles-st"
+    }
+   ],
+   "lastChecked": "2026-12-25",
+   "notes": "Holiday hours listed on the store page: 12/24: 9:00 AM–3:00 PM; 12/25: closed; 12/31: closed; 01/01: closed; 01/18: closed."
+  },
+  {
+   "name": "The UPS Store — 198 Tremont St",
+   "website": "https://locations.theupsstore.com/ma/boston/198-tremont-st",
+   "address": {
+    "street": "198 Tremont St",
+    "locality": "Boston",
+    "region": "MA",
+    "postalCode": "02116"
+   },
+   "phone": "(617) 426-3039",
+   "hours": "Mon–Fri 9:00 AM–7:00 PM; Sat 10:00 AM–6:00 PM; Sun 11:00 AM–4:00 PM",
+   "facts": [
+    {
+     "label": "Fax",
+     "value": "Fax services (send and receive) listed on the store page; price set by the store, so ask at the counter"
+    },
+    {
+     "label": "Store fax number",
+     "value": "(617) 426-2974 (for receiving; confirm with the store first)"
+    }
+   ],
+   "sources": [
+    {
+     "label": "The UPS Store location page",
+     "url": "https://locations.theupsstore.com/ma/boston/198-tremont-st"
+    }
+   ],
+   "lastChecked": "2026-12-25",
+   "notes": "Holiday hours listed on the store page: 12/24: 9:00 AM–3:00 PM; 12/25: closed; 12/31: closed; 01/01: closed; 01/18: closed."
+  },
+  {
+   "name": "The UPS Store — 263 Huntington Ave",
+   "website": "https://locations.theupsstore.com/ma/boston/263-huntington-ave",
+   "address": {
+    "street": "263 Huntington Ave",
+    "locality": "Boston",
+    "region": "MA",
+    "postalCode": "02115"
+   },
+   "phone": "(617) 437-8818",
+   "hours": "Mon–Fri 9:00 AM–7:00 PM; Sat 10:00 AM–6:00 PM; Sun 11:00 AM–4:00 PM",
+   "facts": [
+    {
+     "label": "Fax",
+     "value": "Fax services (send and receive) listed on the store page; price set by the store, so ask at the counter"
+    },
+    {
+     "label": "Store fax number",
+     "value": "(617) 437-8812 (for receiving; confirm with the store first)"
+    }
+   ],
+   "sources": [
+    {
+     "label": "The UPS Store location page",
+     "url": "https://locations.theupsstore.com/ma/boston/263-huntington-ave"
+    }
+   ],
+   "lastChecked": "2026-12-25",
+   "notes": "Holiday hours listed on the store page: 12/24: 9:00 AM–3:00 PM; 12/25: closed; 12/31: closed; 01/01: closed; 01/18: closed."
+  },
+  {
+   "name": "The UPS Store — 292 Newbury St",
+   "website": "https://locations.theupsstore.com/ma/boston/292-newbury-st",
+   "address": {
+    "street": "292 Newbury St",
+    "locality": "Boston",
+    "region": "MA",
+    "postalCode": "02115"
+   },
+   "phone": "(617) 437-9303",
+   "hours": "Mon–Fri 9:00 AM–7:00 PM; Sat 10:00 AM–6:00 PM; Sun 11:00 AM–4:00 PM",
+   "facts": [
+    {
+     "label": "Fax",
+     "value": "Fax services (send and receive) listed on the store page; price set by the store, so ask at the counter"
+    },
+    {
+     "label": "Store fax number",
+     "value": "(617) 437-9655 (for receiving; confirm with the store first)"
+    }
+   ],
+   "sources": [
+    {
+     "label": "The UPS Store location page",
+     "url": "https://locations.theupsstore.com/ma/boston/292-newbury-st"
+    }
+   ],
+   "lastChecked": "2026-12-25",
+   "notes": "Holiday hours listed on the store page: 12/24: 9:00 AM–3:00 PM; 12/25: closed; 12/31: closed; 01/01: closed; 01/18: closed."
+  },
+  {
+   "name": "The UPS Store — 398 Columbus Ave",
+   "website": "https://locations.theupsstore.com/ma/boston/398-columbus-ave",
+   "address": {
+    "street": "398 Columbus Ave",
+    "locality": "Boston",
+    "region": "MA",
+    "postalCode": "02116"
+   },
+   "phone": "(617) 859-7780",
+   "hours": "Mon–Fri 9:00 AM–7:00 PM; Sat 10:00 AM–6:00 PM; Sun 11:00 AM–4:00 PM",
+   "facts": [
+    {
+     "label": "Fax",
+     "value": "Fax services (send and receive) listed on the store page; price set by the store, so ask at the counter"
+    },
+    {
+     "label": "Store fax number",
+     "value": "(617) 424-9293 (for receiving; confirm with the store first)"
+    }
+   ],
+   "sources": [
+    {
+     "label": "The UPS Store location page",
+     "url": "https://locations.theupsstore.com/ma/boston/398-columbus-ave"
+    }
+   ],
+   "lastChecked": "2026-12-25",
+   "notes": "Holiday hours listed on the store page: 12/24: 9:00 AM–3:00 PM; 12/25: closed; 12/31: closed; 01/01: closed; 01/18: closed."
+  },
+  {
+   "name": "The UPS Store — 71 Commercial St",
+   "website": "https://locations.theupsstore.com/ma/boston/71-commercial-st",
+   "address": {
+    "street": "71 Commercial St",
+    "locality": "Boston",
+    "region": "MA",
+    "postalCode": "02109"
+   },
+   "phone": "(617) 670-1121",
+   "hours": "Mon–Fri 8:00 AM–6:30 PM; Sat 10:00 AM–4:00 PM; Sun 10:00 AM–3:00 PM",
+   "facts": [
+    {
+     "label": "Fax",
+     "value": "Fax services (send and receive) listed on the store page; price set by the store, so ask at the counter"
+    },
+    {
+     "label": "Store fax number",
+     "value": "(617) 670-1422 (for receiving; confirm with the store first)"
+    }
+   ],
+   "sources": [
+    {
+     "label": "The UPS Store location page",
+     "url": "https://locations.theupsstore.com/ma/boston/71-commercial-st"
+    }
+   ],
+   "lastChecked": "2026-12-25",
+   "notes": "Holiday hours listed on the store page: 12/24: 8:00 AM–3:00 PM; 12/25: closed; 12/31: closed; 01/01: closed; 01/18: closed."
+  }
+ ],
+ "tips": [
+  "FedEx Office lists sending at $2.19 per page local and $2.49 per page domestic long distance, and receiving at $1.59 per page at the three locations above (as listed on 2026-12-25). Other Boston FedEx Office pages, including hotel and convention center locations on Summer Street, Boylston Street, Dalton Street, Huntington Avenue and Park Plaza and campus locations on Cummington Mall and Albany Street, list fax services with different prices but do not list self-service faxing, so they are not included.",
+  "To receive a fax, give the sender the store fax number from a card above, and call the store first so they know to expect it.",
+  "Sundays: all eight UPS Store locations listed here show Sunday hours on their store pages, for example 1363 Boylston St (10:00 AM–4:00 PM), 71 Commercial St (10:00 AM–3:00 PM) and 292 Newbury St (11:00 AM–4:00 PM).",
+  "Holiday week: the UPS Store pages listed here show short hours on December 24 and closures on December 25, January 1 and January 18. 1363 Boylston St lists December 31 hours of 8:30 AM–3:00 PM, while the other seven UPS Store locations listed here show December 31 as closed. See each card's notes."
+ ],
+ "faqs": [
+  {
+   "q": "How much does it cost to fax at FedEx Office in Boston?",
+   "a": "The Boston FedEx Office location pages listed here show sending at $2.19 per page for a local fax and $2.49 per page for a domestic fax, and receiving at $1.59 per page (as listed on 2026-12-25)."
+  },
+  {
+   "q": "Where can I receive a fax in Boston?",
+   "a": "FedEx Office locations list receiving faxes, and UPS Store locations list fax services with their own fax numbers. Each card above shows the store's fax number. Call first so the store expects your fax."
+  },
+  {
+   "q": "Is there a fax place open on Sunday in Boston?",
+   "a": "All eight UPS Store locations listed here show Sunday hours on their store pages, for example 1363 Boylston St (10:00 AM–4:00 PM), 71 Commercial St (10:00 AM–3:00 PM) and 198 Tremont St (11:00 AM–4:00 PM). Check each card for its Sunday hours."
+  }
+ ]
+}
