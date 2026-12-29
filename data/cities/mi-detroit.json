@@ -1,0 +1,640 @@
+{
+  "city": "Detroit",
+  "state": "MI",
+  "stateName": "Michigan",
+  "citySlug": "detroit",
+  "lastUpdated": "2026-12-28",
+  "metaDescription": "Where to send or receive a fax in Detroit, MI: FedEx Office and UPS Store locations in Detroit, Dearborn, Ferndale, Livonia, Royal Oak and Southfield, with fax numbers, hours and listed prices.",
+  "intro": "This page covers walk-in faxing at shipping and print stores in Detroit and nearby communities. FedEx Office locations list self-service faxing with published starting prices, and The UPS Store locations list fax services with a store fax number for receiving. Below are 20 locations in Detroit, Dearborn, Ferndale, Livonia, Royal Oak and Southfield: 5 FedEx Office centers and 15 UPS Store locations, each checked on its own store page on December 28, 2026. Public libraries are not covered.",
+  "listings": [
+    {
+      "name": "FedEx Office — 3670 Woodward Ave Suite 102",
+      "website": "https://local.fedex.com/en-us/mi/detroit/office-0422",
+      "address": {
+        "street": "3670 Woodward Ave Suite 102",
+        "locality": "Detroit",
+        "region": "MI",
+        "postalCode": "48201"
+      },
+      "hours": "Not in the page's text; the FedEx location page shows them in a browser. Check before you go.",
+      "facts": [
+        {
+          "label": "Fax",
+          "value": "Self-service faxing (send and receive)"
+        },
+        {
+          "label": "Price",
+          "value": "Starting at $2.19 to send a local fax and $2.49 to send a domestic fax; receiving starts at $1.59 (as listed on 2026-12-28)"
+        },
+        {
+          "label": "Store fax number",
+          "value": "(313) 832-4826 (for receiving)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "FedEx Office location page",
+          "url": "https://local.fedex.com/en-us/mi/detroit/office-0422"
+        }
+      ],
+      "lastChecked": "2026-12-28"
+    },
+    {
+      "name": "FedEx Office — 15851 Ford Rd",
+      "website": "https://local.fedex.com/en-us/mi/dearborn/office-0487",
+      "address": {
+        "street": "15851 Ford Rd",
+        "locality": "Dearborn",
+        "region": "MI",
+        "postalCode": "48126"
+      },
+      "hours": "Not in the page's text; the FedEx location page shows them in a browser. Check before you go.",
+      "facts": [
+        {
+          "label": "Fax",
+          "value": "Self-service faxing (send and receive)"
+        },
+        {
+          "label": "Price",
+          "value": "Starting at $2.19 to send a local fax and $2.49 to send a domestic fax; receiving starts at $1.59 (as listed on 2026-12-28)"
+        },
+        {
+          "label": "Store fax number",
+          "value": "(313) 271-3861 (for receiving)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "FedEx Office location page",
+          "url": "https://local.fedex.com/en-us/mi/dearborn/office-0487"
+        }
+      ],
+      "lastChecked": "2026-12-28"
+    },
+    {
+      "name": "FedEx Office — 23100 Michigan Ave Suite C",
+      "website": "https://local.fedex.com/en-us/mi/dearborn/office-0576",
+      "address": {
+        "street": "23100 Michigan Ave Suite C",
+        "locality": "Dearborn",
+        "region": "MI",
+        "postalCode": "48124"
+      },
+      "hours": "Not in the page's text; the FedEx location page shows them in a browser. Check before you go.",
+      "facts": [
+        {
+          "label": "Fax",
+          "value": "Self-service faxing (send and receive)"
+        },
+        {
+          "label": "Price",
+          "value": "Starting at $2.19 to send a local fax and $2.49 to send a domestic fax; receiving starts at $1.59 (as listed on 2026-12-28)"
+        },
+        {
+          "label": "Store fax number",
+          "value": "(313) 359-3128 (for receiving)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "FedEx Office location page",
+          "url": "https://local.fedex.com/en-us/mi/dearborn/office-0576"
+        }
+      ],
+      "lastChecked": "2026-12-28"
+    },
+    {
+      "name": "FedEx Office — 311 S Main St",
+      "website": "https://local.fedex.com/en-us/mi/royal-oak/office-2127",
+      "address": {
+        "street": "311 S Main St",
+        "locality": "Royal Oak",
+        "region": "MI",
+        "postalCode": "48067"
+      },
+      "hours": "Not in the page's text; the FedEx location page shows them in a browser. Check before you go.",
+      "facts": [
+        {
+          "label": "Fax",
+          "value": "Self-service faxing (send and receive)"
+        },
+        {
+          "label": "Price",
+          "value": "Starting at $2.19 to send a local fax and $2.49 to send a domestic fax; receiving starts at $1.59 (as listed on 2026-12-28)"
+        },
+        {
+          "label": "Store fax number",
+          "value": "(248) 545-5478 (for receiving)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "FedEx Office location page",
+          "url": "https://local.fedex.com/en-us/mi/royal-oak/office-2127"
+        }
+      ],
+      "lastChecked": "2026-12-28"
+    },
+    {
+      "name": "FedEx Office — 29119 Telegraph Rd",
+      "website": "https://local.fedex.com/en-us/mi/southfield/office-0441",
+      "address": {
+        "street": "29119 Telegraph Rd",
+        "locality": "Southfield",
+        "region": "MI",
+        "postalCode": "48034"
+      },
+      "hours": "Not in the page's text; the FedEx location page shows them in a browser. Check before you go.",
+      "facts": [
+        {
+          "label": "Fax",
+          "value": "Self-service faxing (send and receive)"
+        },
+        {
+          "label": "Price",
+          "value": "Starting at $2.19 to send a local fax and $2.49 to send a domestic fax; receiving starts at $1.59 (as listed on 2026-12-28)"
+        },
+        {
+          "label": "Store fax number",
+          "value": "(248) 355-5673 (for receiving)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "FedEx Office location page",
+          "url": "https://local.fedex.com/en-us/mi/southfield/office-0441"
+        }
+      ],
+      "lastChecked": "2026-12-28"
+    },
+    {
+      "name": "The UPS Store — 18701 Grand River",
+      "website": "https://locations.theupsstore.com/mi/detroit/18701-grand-river",
+      "address": {
+        "street": "18701 Grand River",
+        "locality": "Detroit",
+        "region": "MI",
+        "postalCode": "48223"
+      },
+      "phone": "(313) 659-0500",
+      "hours": "Mon–Tue 9:00 AM–7:00 PM; Wed–Thu 8:30 AM–7:00 PM; Fri 9:00 AM–7:00 PM; Sat 9:00 AM–4:00 PM; Sun 11:00 AM–4:00 PM",
+      "facts": [
+        {
+          "label": "Fax",
+          "value": "Fax services (send and receive) listed on the store page; price set by the store, so ask at the counter"
+        },
+        {
+          "label": "Store fax number",
+          "value": "(313) 273-8858 (for receiving; confirm with the store first)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "The UPS Store location page",
+          "url": "https://locations.theupsstore.com/mi/detroit/18701-grand-river"
+        }
+      ],
+      "lastChecked": "2026-12-28",
+      "notes": "Holiday hours listed on the store page: 12/31: closed; 01/01: closed; 01/18: closed."
+    },
+    {
+      "name": "The UPS Store — 269 Walker St",
+      "website": "https://locations.theupsstore.com/mi/detroit/269-walker-st",
+      "address": {
+        "street": "269 Walker St",
+        "locality": "Detroit",
+        "region": "MI",
+        "postalCode": "48207"
+      },
+      "phone": "(313) 392-6000",
+      "hours": "Mon–Fri 9:00 AM–7:00 PM; Sat 10:00 AM–6:00 PM; Sun 10:00 AM–3:00 PM",
+      "facts": [
+        {
+          "label": "Fax",
+          "value": "Fax services (send and receive) listed on the store page; price set by the store, so ask at the counter"
+        },
+        {
+          "label": "Store fax number",
+          "value": "(313) 262-6692 (for receiving; confirm with the store first)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "The UPS Store location page",
+          "url": "https://locations.theupsstore.com/mi/detroit/269-walker-st"
+        }
+      ],
+      "lastChecked": "2026-12-28",
+      "notes": "Holiday hours listed on the store page: 12/31: closed; 01/01: closed; 01/18: closed."
+    },
+    {
+      "name": "The UPS Store — 4501 Woodward Ave",
+      "website": "https://locations.theupsstore.com/mi/detroit/4501-woodward-ave",
+      "address": {
+        "street": "4501 Woodward Ave",
+        "locality": "Detroit",
+        "region": "MI",
+        "postalCode": "48201"
+      },
+      "phone": "(313) 656-4017",
+      "hours": "Mon–Fri 8:30 AM–7:00 PM; Sat 9:30 AM–3:00 PM; Sun 10:00 AM–3:00 PM",
+      "facts": [
+        {
+          "label": "Fax",
+          "value": "Fax services (send and receive) listed on the store page; price set by the store, so ask at the counter"
+        },
+        {
+          "label": "Store fax number",
+          "value": "(313) 656-4027 (for receiving; confirm with the store first)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "The UPS Store location page",
+          "url": "https://locations.theupsstore.com/mi/detroit/4501-woodward-ave"
+        }
+      ],
+      "lastChecked": "2026-12-28",
+      "notes": "Holiday hours listed on the store page: 12/31: closed; 01/01: closed; 01/18: closed."
+    },
+    {
+      "name": "The UPS Store — 535 Griswold Street",
+      "website": "https://locations.theupsstore.com/mi/detroit/535-griswold-street",
+      "address": {
+        "street": "535 Griswold Street",
+        "locality": "Detroit",
+        "region": "MI",
+        "postalCode": "48226"
+      },
+      "phone": "(313) 963-7080",
+      "hours": "Mon–Fri 9:00 AM–7:30 PM; Sat 9:00 AM–2:30 PM; Sun Closed",
+      "facts": [
+        {
+          "label": "Fax",
+          "value": "Fax services (send and receive) listed on the store page; price set by the store, so ask at the counter"
+        },
+        {
+          "label": "Store fax number",
+          "value": "(313) 963-7068 (for receiving; confirm with the store first)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "The UPS Store location page",
+          "url": "https://locations.theupsstore.com/mi/detroit/535-griswold-street"
+        }
+      ],
+      "lastChecked": "2026-12-28",
+      "notes": "Holiday hours listed on the store page: 12/31: closed; 01/01: closed; 01/18: closed."
+    },
+    {
+      "name": "The UPS Store — 7715 E Seven Mile Rd",
+      "website": "https://locations.theupsstore.com/mi/detroit/7715-e-seven-mile-rd",
+      "address": {
+        "street": "7715 E Seven Mile Rd",
+        "locality": "Detroit",
+        "region": "MI",
+        "postalCode": "48234"
+      },
+      "phone": "(313) 826-0403",
+      "hours": "Mon–Fri 9:00 AM–7:00 PM; Sat 9:00 AM–4:00 PM; Sun 10:00 AM–4:00 PM",
+      "facts": [
+        {
+          "label": "Fax",
+          "value": "Fax services (send and receive) listed on the store page; price set by the store, so ask at the counter"
+        },
+        {
+          "label": "Store fax number",
+          "value": "(313) 826-0637 (for receiving; confirm with the store first)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "The UPS Store location page",
+          "url": "https://locations.theupsstore.com/mi/detroit/7715-e-seven-mile-rd"
+        }
+      ],
+      "lastChecked": "2026-12-28",
+      "notes": "Holiday hours listed on the store page: 12/31: closed; 01/01: closed; 01/18: closed."
+    },
+    {
+      "name": "The UPS Store — 23875 Michigan Ave",
+      "website": "https://locations.theupsstore.com/mi/dearborn/23875-michigan-ave",
+      "address": {
+        "street": "23875 Michigan Ave",
+        "locality": "Dearborn",
+        "region": "MI",
+        "postalCode": "48124"
+      },
+      "phone": "(313) 633-9564",
+      "hours": "Mon–Fri 7:30 AM–6:30 PM; Sat 9:30 AM–2:00 PM; Sun Closed",
+      "facts": [
+        {
+          "label": "Fax",
+          "value": "Fax services (send and receive) listed on the store page; price set by the store, so ask at the counter"
+        },
+        {
+          "label": "Store fax number",
+          "value": "(313) 914-5853 (for receiving; confirm with the store first)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "The UPS Store location page",
+          "url": "https://locations.theupsstore.com/mi/dearborn/23875-michigan-ave"
+        }
+      ],
+      "lastChecked": "2026-12-28",
+      "notes": "Holiday hours listed on the store page: 12/31: closed; 01/01: closed; 01/18: closed."
+    },
+    {
+      "name": "The UPS Store — 3319 Greenfield Rd",
+      "website": "https://locations.theupsstore.com/mi/dearborn/3319-greenfield-rd",
+      "address": {
+        "street": "3319 Greenfield Rd",
+        "locality": "Dearborn",
+        "region": "MI",
+        "postalCode": "48120"
+      },
+      "phone": "(313) 336-6099",
+      "hours": "Mon–Fri 8:00 AM–7:00 PM; Sat 10:00 AM–2:00 PM; Sun 10:00 AM–3:00 PM",
+      "facts": [
+        {
+          "label": "Fax",
+          "value": "Fax services (send and receive) listed on the store page; price set by the store, so ask at the counter"
+        },
+        {
+          "label": "Store fax number",
+          "value": "(313) 336-9033 (for receiving; confirm with the store first)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "The UPS Store location page",
+          "url": "https://locations.theupsstore.com/mi/dearborn/3319-greenfield-rd"
+        }
+      ],
+      "lastChecked": "2026-12-28",
+      "notes": "Holiday hours listed on the store page: 12/31: closed; 01/01: closed; 01/18: closed."
+    },
+    {
+      "name": "The UPS Store — 23133 Woodward Ave",
+      "website": "https://locations.theupsstore.com/mi/ferndale/23133-woodward-ave",
+      "address": {
+        "street": "23133 Woodward Ave",
+        "locality": "Ferndale",
+        "region": "MI",
+        "postalCode": "48220"
+      },
+      "phone": "(248) 629-6226",
+      "hours": "Mon–Fri 9:00 AM–7:00 PM; Sat 9:00 AM–5:00 PM; Sun 11:00 AM–4:00 PM",
+      "facts": [
+        {
+          "label": "Fax",
+          "value": "Fax services (send and receive) listed on the store page; price set by the store, so ask at the counter"
+        },
+        {
+          "label": "Store fax number",
+          "value": "(248) 629-6227 (for receiving; confirm with the store first)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "The UPS Store location page",
+          "url": "https://locations.theupsstore.com/mi/ferndale/23133-woodward-ave"
+        }
+      ],
+      "lastChecked": "2026-12-28",
+      "notes": "Holiday hours listed on the store page: 12/31: closed; 01/01: closed; 01/18: closed."
+    },
+    {
+      "name": "The UPS Store — 29203 Plymouth Rd",
+      "website": "https://locations.theupsstore.com/mi/livonia/29203-plymouth-rd",
+      "address": {
+        "street": "29203 Plymouth Rd",
+        "locality": "Livonia",
+        "region": "MI",
+        "postalCode": "48150"
+      },
+      "phone": "(734) 469-4979",
+      "hours": "Mon–Fri 8:30 AM–7:00 PM; Sat 9:30 AM–5:00 PM; Sun 9:30 AM–3:00 PM",
+      "facts": [
+        {
+          "label": "Fax",
+          "value": "Fax services (send and receive) listed on the store page; price set by the store, so ask at the counter"
+        },
+        {
+          "label": "Store fax number",
+          "value": "(734) 469-4674 (for receiving; confirm with the store first)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "The UPS Store location page",
+          "url": "https://locations.theupsstore.com/mi/livonia/29203-plymouth-rd"
+        }
+      ],
+      "lastChecked": "2026-12-28",
+      "notes": "Holiday hours listed on the store page: 12/31: closed; 01/01: closed; 01/18: closed."
+    },
+    {
+      "name": "The UPS Store — 33006 W 7 Mile Rd",
+      "website": "https://locations.theupsstore.com/mi/livonia/33006-w-7-mile-rd",
+      "address": {
+        "street": "33006 W 7 Mile Rd",
+        "locality": "Livonia",
+        "region": "MI",
+        "postalCode": "48152"
+      },
+      "phone": "(248) 888-9060",
+      "hours": "Mon–Fri 9:00 AM–7:00 PM; Sat 9:00 AM–5:00 PM; Sun 12:00 PM–5:00 PM",
+      "facts": [
+        {
+          "label": "Fax",
+          "value": "Fax services (send and receive) listed on the store page; price set by the store, so ask at the counter"
+        },
+        {
+          "label": "Store fax number",
+          "value": "(734) 245-8588 (for receiving; confirm with the store first)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "The UPS Store location page",
+          "url": "https://locations.theupsstore.com/mi/livonia/33006-w-7-mile-rd"
+        }
+      ],
+      "lastChecked": "2026-12-28",
+      "notes": "Holiday hours listed on the store page: 12/31: closed; 01/01: closed; 01/18: closed."
+    },
+    {
+      "name": "The UPS Store — 37637 Five Mile Rd",
+      "website": "https://locations.theupsstore.com/mi/livonia/37637-five-mile-rd",
+      "address": {
+        "street": "37637 Five Mile Rd",
+        "locality": "Livonia",
+        "region": "MI",
+        "postalCode": "48154"
+      },
+      "phone": "(734) 542-9200",
+      "hours": "Mon–Fri 9:00 AM–7:00 PM; Sat 9:00 AM–5:00 PM; Sun Closed",
+      "facts": [
+        {
+          "label": "Fax",
+          "value": "Fax services (send and receive) listed on the store page; price set by the store, so ask at the counter"
+        },
+        {
+          "label": "Store fax number",
+          "value": "(734) 542-0111 (for receiving; confirm with the store first)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "The UPS Store location page",
+          "url": "https://locations.theupsstore.com/mi/livonia/37637-five-mile-rd"
+        }
+      ],
+      "lastChecked": "2026-12-28",
+      "notes": "Holiday hours listed on the store page: 12/31: closed; 01/01: closed; 01/18: closed."
+    },
+    {
+      "name": "The UPS Store — 29488 Woodward Ave",
+      "website": "https://locations.theupsstore.com/mi/royal-oak/29488-woodward-ave",
+      "address": {
+        "street": "29488 Woodward Ave",
+        "locality": "Royal Oak",
+        "region": "MI",
+        "postalCode": "48073"
+      },
+      "phone": "(248) 548-8178",
+      "hours": "Mon–Fri 8:00 AM–7:00 PM; Sat 10:00 AM–5:00 PM; Sun 10:00 AM–3:00 PM",
+      "facts": [
+        {
+          "label": "Fax",
+          "value": "Fax services (send and receive) listed on the store page; price set by the store, so ask at the counter"
+        },
+        {
+          "label": "Store fax number",
+          "value": "(248) 548-8176 (for receiving; confirm with the store first)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "The UPS Store location page",
+          "url": "https://locations.theupsstore.com/mi/royal-oak/29488-woodward-ave"
+        }
+      ],
+      "lastChecked": "2026-12-28",
+      "notes": "Holiday hours listed on the store page: 12/31: closed; 01/01: closed; 01/18: closed."
+    },
+    {
+      "name": "The UPS Store — 19785 W 12 Mile Rd",
+      "website": "https://locations.theupsstore.com/mi/southfield/19785-w-12-mile-rd",
+      "address": {
+        "street": "19785 W 12 Mile Rd",
+        "locality": "Southfield",
+        "region": "MI",
+        "postalCode": "48076"
+      },
+      "phone": "(248) 559-1690",
+      "hours": "Mon–Fri 8:00 AM–6:30 PM; Sat–Sun 10:00 AM–4:00 PM",
+      "facts": [
+        {
+          "label": "Fax",
+          "value": "Fax services (send and receive) listed on the store page; price set by the store, so ask at the counter"
+        },
+        {
+          "label": "Store fax number",
+          "value": "(248) 559-5884 (for receiving; confirm with the store first)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "The UPS Store location page",
+          "url": "https://locations.theupsstore.com/mi/southfield/19785-w-12-mile-rd"
+        }
+      ],
+      "lastChecked": "2026-12-28",
+      "notes": "Holiday hours listed on the store page: 12/31: closed; 01/01: closed; 01/18: closed."
+    },
+    {
+      "name": "The UPS Store — 21321 Telegraph Road",
+      "website": "https://locations.theupsstore.com/mi/southfield/21321-telegraph-road",
+      "address": {
+        "street": "21321 Telegraph Road",
+        "locality": "Southfield",
+        "region": "MI",
+        "postalCode": "48033"
+      },
+      "phone": "(248) 546-7234",
+      "hours": "Mon–Fri 9:00 AM–7:00 PM; Sat–Sun 10:00 AM–5:00 PM",
+      "facts": [
+        {
+          "label": "Fax",
+          "value": "Fax services (send and receive) listed on the store page; price set by the store, so ask at the counter"
+        },
+        {
+          "label": "Store fax number",
+          "value": "(248) 546-5619 (for receiving; confirm with the store first)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "The UPS Store location page",
+          "url": "https://locations.theupsstore.com/mi/southfield/21321-telegraph-road"
+        }
+      ],
+      "lastChecked": "2026-12-28",
+      "notes": "Holiday hours listed on the store page: 12/31: 9:00 AM–5:00 PM; 01/01: closed; 01/18: 9:00 AM–7:00 PM."
+    },
+    {
+      "name": "The UPS Store — 29476 Northwestern Hwy",
+      "website": "https://locations.theupsstore.com/mi/southfield/29476-northwestern-hwy",
+      "address": {
+        "street": "29476 Northwestern Hwy",
+        "locality": "Southfield",
+        "region": "MI",
+        "postalCode": "48034"
+      },
+      "phone": "(248) 352-6968",
+      "hours": "Mon–Fri 8:30 AM–7:00 PM; Sat 10:00 AM–4:00 PM; Sun 10:00 AM–3:00 PM",
+      "facts": [
+        {
+          "label": "Fax",
+          "value": "Fax services (send and receive) listed on the store page; price set by the store, so ask at the counter"
+        },
+        {
+          "label": "Store fax number",
+          "value": "(248) 352-6970 (for receiving; confirm with the store first)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "The UPS Store location page",
+          "url": "https://locations.theupsstore.com/mi/southfield/29476-northwestern-hwy"
+        }
+      ],
+      "lastChecked": "2026-12-28",
+      "notes": "Holiday hours listed on the store page: 12/31: closed; 01/01: closed; 01/18: closed."
+    }
+  ],
+  "tips": [
+    "All 5 FedEx Office location pages listed here show sending starting at $2.19 for a local fax and $2.49 for a domestic fax, and receiving starting at $1.59 (as listed on 2026-12-28).",
+    "To receive a fax, give the sender the store fax number from a card above, and call the store first so they know to expect it.",
+    "Sundays: 12 of the 15 UPS Store locations listed here show Sunday hours: 3319 Greenfield Rd, Dearborn (10:00 AM–3:00 PM); 18701 Grand River, Detroit (11:00 AM–4:00 PM); 269 Walker St, Detroit (10:00 AM–3:00 PM); 4501 Woodward Ave, Detroit (10:00 AM–3:00 PM); 7715 E Seven Mile Rd, Detroit (10:00 AM–4:00 PM); 23133 Woodward Ave, Ferndale (11:00 AM–4:00 PM); 29203 Plymouth Rd, Livonia (9:30 AM–3:00 PM); 33006 W 7 Mile Rd, Livonia (12:00 PM–5:00 PM); 29488 Woodward Ave, Royal Oak (10:00 AM–3:00 PM); 19785 W 12 Mile Rd, Southfield (10:00 AM–4:00 PM); 21321 Telegraph Road, Southfield (10:00 AM–5:00 PM); 29476 Northwestern Hwy, Southfield (10:00 AM–3:00 PM)."
+  ],
+  "faqs": [
+    {
+      "q": "How much does it cost to fax at FedEx Office in the Detroit area?",
+      "a": "All 5 FedEx Office location pages listed here show sending starting at $2.19 for a local fax and $2.49 for a domestic fax, and receiving starting at $1.59 (as listed on 2026-12-28)."
+    },
+    {
+      "q": "Where can I receive a fax in Detroit?",
+      "a": "FedEx Office locations list receiving faxes, and UPS Store locations list fax services with their own fax numbers. Each card above shows the store's fax number. Call first so the store expects your fax."
+    },
+    {
+      "q": "Is there a fax place open on Sunday in the Detroit area?",
+      "a": "12 UPS Store locations listed here show Sunday hours: 3319 Greenfield Rd, Dearborn (10:00 AM–3:00 PM); 18701 Grand River, Detroit (11:00 AM–4:00 PM); 269 Walker St, Detroit (10:00 AM–3:00 PM); 4501 Woodward Ave, Detroit (10:00 AM–3:00 PM); 7715 E Seven Mile Rd, Detroit (10:00 AM–4:00 PM); 23133 Woodward Ave, Ferndale (11:00 AM–4:00 PM); 29203 Plymouth Rd, Livonia (9:30 AM–3:00 PM); 33006 W 7 Mile Rd, Livonia (12:00 PM–5:00 PM); 29488 Woodward Ave, Royal Oak (10:00 AM–3:00 PM); 19785 W 12 Mile Rd, Southfield (10:00 AM–4:00 PM); 21321 Telegraph Road, Southfield (10:00 AM–5:00 PM); 29476 Northwestern Hwy, Southfield (10:00 AM–3:00 PM)."
+    }
+  ]
+}
